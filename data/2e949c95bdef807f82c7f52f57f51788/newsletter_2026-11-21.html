@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jesse’s AI Newsletter - Saturday, November 21, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 6px; font-weight: 700; }
+.date { color: #666; margin-bottom: 20px; font-size: 14px; }
+.intro { font-size: 14px; color: #333; margin-bottom: 24px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 15px; font-size: 14px; line-height: 1.7; }
+.item-title { font-weight: 600; display: block; margin-bottom: 3px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 6px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+svg { display: inline-block; width: 14px; height: 14px; margin-right: 4px; vertical-align: -2px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Jesse’s AI Newsletter - Saturday, November 21, 2026</h1>
+<div class="date">Saturday, November 21, 2026</div>
+
+<div class="intro">Quiet on releases. The Riemann story deepens (Lean verification + a second, fully-human proof), Zvi dissects the GPT-6.2 system card, Notion reframes itself around "context systems," and the RSI-hiring backlash marks a real shift in community mood.</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" /></svg> Riemann — Update</h2>
+<ul>
+<li><span class="item-title">A Lean verification effort is underway, and a second (human) proof appears</span>
+<span class="source"><a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/">Lean Community</a></span> <span class="source"><a href="https://math216.wordpress.com/2026/11/20/hurried-announcement-alessandro-masullo-grh/">math216</a></span> The Lean verification files for the Alpöge/Claude proof are live (581 pts on HN). Separately, <mark>Alessandro Masullo rushed out a claimed <em>purely human</em> proof of the Generalized RH</mark>, and Terence Tao <a href="https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/">connects GRH to Navier–Stokes singularity work</a>. Still unverified, but the canary story is only getting bigger.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17 9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2Z" /></svg> Frontier Models</h2>
+<ul>
+<li><span class="item-title">Zvi: "GPT-6.2 Astra and Sol: The System Card"</span>
+<span class="source"><a href="https://thezvi.substack.com/p/gpt-62-astra-and-sol-the-system-card">Zvi</a></span> Full RTFB treatment of OpenAI's latest — "we have to stop meeting like this." Companion read to the launch coverage; worth it for the safety-card detail (monitorability, self-improvement thresholds).</li>
+<li><span class="item-title">GPT-6.2 Astra jumps to 41.2% on Ember-0 robotics benchmark</span>
+<span class="source"><a href="https://twitter.com/xdofai/status/2123822009696342190">X: xdof</a></span> Up from 19.6% for GPT-6 Astra in early September; the evaluator expects Ember-0 to be saturated soon — fast movement on embodied/robotics capability.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M12 17.25h.007v.008H12v-.008ZM21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" /></svg> AI Safety Discourse</h2>
+<ul>
+<li><span class="item-title">Richard Ngo: stop forecasting "timelines" without saying timelines to <em>what</em></span>
+<span class="source"><a href="https://twitter.com/RichardMCNgo/status/2124201464432370006">X: Richard Ngo</a></span> Argues RSI and "intelligence explosion" are <em>already happening</em>, so those thresholds are useless anchors. Proposes concrete capability milestones (designing a non-protein replicator, 1M tonnes/yr to orbit) to keep the discourse honest — and decoupling willingness to confront labs from short-timeline fear.</li>
+<li><span class="item-title">Community backlash as a researcher announces joining OpenAI's RSI team</span>
+<span class="source"><a href="https://twitter.com/GroundhogStrat/status/2123826118855721081">X: GroundhogStrat</a></span> Top replies to the hiring announcement were overwhelmingly "please quit/reconsider" — a visible shift from the praise such posts drew months ago. Several safety researchers (sjgadler, ilex_ulmus) openly called the work harmful.</li>
+<li><span class="item-title">Jack Clark (Economist): AI will accelerate scientific progress</span>
+<span class="source"><a href="https://www.economist.com/the-world-ahead/2026/11/18/ai-will-accelerate-scientific-progress-says-jack-clark">X: Jack Clark</a></span> "How we build the infra to support it and deal with the associated safety issues will define 2027 and beyond." Timely framing given the week's math results.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63" /></svg> Productivity & Tools</h2>
+<ul>
+<li><span class="item-title">Notion launches "A New Shape for Work" — context systems</span>
+<span class="source"><a href="https://www.notion.com/a-new-shape-for-work">Notion</a></span> <span class="source"><a href="https://twitter.com/akothari/status/2123859157208248430">X: Akshay Kothari</a></span> Notion's biggest reframe in a while: positioning your workspace as the <mark>interoperable context/skills layer that your AI agents read, write, and act from</mark> (Claude, Codex, Cursor via MCP). Power users are already pointing Claude's skills at a Notion DB. Squarely in your Notion/AI-workflow lane.</li>
+<li><span class="item-title">Superwhisper ships an iOS dictation keyboard (no app-switching)</span>
+<span class="source"><a href="https://twitter.com/superwhisper/status/2123902788887302235">X: superwhisper</a></span> Dictate in-place on iOS, plus adaptive touch/swipe learning, 75 languages, local-or-cloud models — benchmarked 92% vs iOS's 87%. Follows the Raycast dictation race from earlier this week; the keyboard is free.</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
