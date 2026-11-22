@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jesse’s AI Newsletter - Sunday, November 22, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 8px; font-weight: 700; }
+.date { color: #666; margin-bottom: 24px; font-size: 14px; }
+.intro { font-size: 14px; color: #333; margin-bottom: 24px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 15px; font-size: 14px; line-height: 1.65; }
+.item-title { font-weight: 600; display: block; margin-bottom: 3px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 6px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+svg { display: inline-block; width: 16px; height: 16px; margin-right: 4px; vertical-align: -3px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Jesse’s AI Newsletter - Sunday, November 22, 2026</h1>
+<div class="date">Sunday, November 22, 2026</div>
+
+<div class="intro">A quiet release day dominated by one thing: OpenAI publicly disclosing its pretraining perplexity history and proposing it as the shared metric for industry-wide pacing limits. The safety community is unusually united in praise.</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z" /></svg> OpenAI: Perplexity as a Shared Pacing Metric</h2>
+<ul>
+<li><span class="item-title">OpenAI discloses its pretraining perplexity history and proposes industry-wide limits</span>
+<span class="source"><a href="https://openai.com/index/perplexity-and-intelligence/">OpenAI</a></span> Jakub Pachocki argues <mark>perplexity (cross-entropy loss) should be the shared benchmark for general intelligence and the basis for cross-lab "common limits"</mark> that developers commit not to cross until monitoring/alignment hits concrete milestones (e.g. a CoT-monitor successor). OpenAI published its internal numbers despite competitive cost. Notable thresholds: GPT-3.5 ~0.99 log-perplexity, GPT-4 ~0.91, "transformative" cyber/math capabilities below 0.8; the model that began producing <a href="https://openai.com/index/perplexity-and-intelligence/#:~:text=log%2Dperplexity%20~0.76">groundbreaking open-math results was ~0.76</a>. Warns of expected monitorability degradation entering the 0.68–0.70 window.</li>
+<li><span class="item-title">Rare cross-community praise — Altman calls it OpenAI's most important publication "in awhile"</span>
+<span class="source"><a href="https://twitter.com/sama/status/2124551594691932405">X: Sam Altman</a></span> Endorsements from <a href="https://twitter.com/boazbaraktcs/status/2124560855270572509">Boaz Barak</a> ("acceleration of pretraining is arguably the highest short-term risk"), Greg Brockman, Ajeya Cotra, and safety folks (Yafah Edelman, daniel_271828, pawtrammell) who frame it as a big win for common knowledge about RSI. Steven Adler: <a href="https://twitter.com/sjgadler/status/2124585097806716966">"Who at Anthropic is going to step up?"</a></li>
+<li><span class="item-title">Hendrycks: implied ~3–5×/yr compute-efficiency gains — but maybe 100×+ this year</span>
+<span class="source"><a href="https://twitter.com/hendrycks/status/2124571381295984764">X: Dan Hendrycks</a></span> Reads the disclosed curve as a third-to-fifth the compute needed each year to hit the same loss, with most of the gain concentrated in the last year.</li>
+<li><span class="item-title">A concrete verifiable mechanism may now be within reach</span>
+<span class="source"><a href="https://twitter.com/yonashav/status/2124588639082393706">X: yonashav</a></span> Sketches an operationalizable pacing rule — <mark>"no large-scale training/inference of any model below perplexity X until time/condition T"</mark> — enforceable via PoUW + zero-knowledge proofs without revealing architecture or user data, open-sourceable and implementable unilaterally by US labs within weeks.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 5.25h.008v.008H12v-.008Z" /></svg> Safety Discourse</h2>
+<ul>
+<li><span class="item-title">Richard Ngo: RSI is "already happening" — stop forecasting to it</span>
+<span class="source"><a href="https://twitter.com/RichardMCNgo/status/2124201464432370006">X: Richard Ngo</a></span> Long thread (52k views) arguing the AI-safety community is confused about what its timelines forecast <em>to</em>; proposes concrete capability anchors (a non-protein replicator, 1M tonnes/yr to orbit) and decoupling willingness to confront labs from short timelines. (Follows his earlier timeline posts; this is a fuller statement.)</li>
+<li><span class="item-title">OpenAI's Model Spec now asks models to weigh effects on animals</span>
+<span class="source"><a href="https://sentientfutures.substack.com/p/incubator-showcase-falcon-fund-openai">Sentient Futures</a></span> October 2026 Model Spec adds animals to its agentic "side-effects" principle (minimize effects on "other people, animals, or the environment"), joining Anthropic's January constitution change — a small but concrete datapoint on how values get specified into frontier models.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" /></svg> Worth a Look</h2>
+<ul>
+<li><span class="item-title">ACX/Metaculus 2027 prediction contest — suggest questions by Nov 30</span>
+<span class="source"><a href="https://www.astralcodexten.com/p/suggest-questions-for-the-2027-acxmetaculus">Astral Codex Ten</a></span> $10k forecaster pool + $3k for question suggesters. AI forecasting agents are eligible this year, and the best are now competitive with strong human forecasters.</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
