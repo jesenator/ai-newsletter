@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jesse’s AI Newsletter - Monday, November 23, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 8px; font-weight: 700; }
+.date { color: #666; margin-bottom: 24px; font-size: 14px; }
+.intro { font-size: 14px; color: #333; margin-bottom: 24px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 26px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 14px; font-size: 14px; line-height: 1.65; }
+.item-title { font-weight: 600; display: block; margin-bottom: 3px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 5px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+svg { display: inline-block; width: 15px; height: 15px; margin-right: 4px; vertical-align: -2px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Jesse’s AI Newsletter - Monday, November 23, 2026</h1>
+<div class="date">Monday, November 23, 2026</div>
+
+<div class="intro">Trump-pressured Nvidia board reinstates Jensen Huang, a bipartisan wave of Senators now openly calls to ban RSI, Meta's AI chief warns against "handing over" society, and two notable safety papers land (Apollo's "Handoff", AISI on monitor evals). Plus a Bay Area flooding warning.</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 3.75h.008v.008H12v-.008Z"/></svg> Policy & Governance</h2>
+<ul>
+<li><span class="item-title">Nvidia board reinstates Jensen Huang as CEO — after Trump dialed into the board meeting</span>
+<span class="source"><a href="https://www.bbc.co.uk/news/articles/cmze750zg0jeo">BBC</a></span><span class="source"><a href="https://news.ycombinator.com/item?id=50611576">HN</a></span> Days after resigning over the Chinese-spy affair scandal, Huang is back; the release notes the board "received input from senior levels of the United States government." <mark>Sam Stein: the US govt pressured a private board to reinstate a CEO who "compromised national security… because they liked what he did to the share price."</mark> (2000+ pts HN.)</li>
+<li><span class="item-title">Commerce adds Megaspeed to Entity List — but omits the rule that would actually block chips</span>
+<span class="source"><a href="https://x.com/ChrisRMcGuire/status/2124982661521502676">X: Chris McGuire</a></span> The listing of the Asian firm accused of funneling Nvidia chips to China doesn't apply the foreign-produced direct product rule, so (since Nvidia chips are made in Taiwan) it has <mark>zero effect on chip sales</mark> — either a drafting error or an intentional weakening.</li>
+<li><span class="item-title">Bipartisan Senate wave now openly calls to rein in RSI</span>
+<span class="source"><a href="https://x.com/SenBooker/status/2124639269545501092">X: Cory Booker</a></span><span class="source"><a href="https://x.com/SenSanders/status/2124979533334118584">X: Bernie Sanders</a></span> Booker: Congress should "rein in the race to recursive self-improvement," require compute/algorithmic-progress reporting, and mandate verifiable shutdown protocols. Sanders demands an immediate pause + ban on superintelligence; Schatz/Warner/Kim say they'll try to pass a guardrails bill this year. Neel Nanda: "The policy conversation has moved SO much."</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 5.25h.008v.008H12v-.008Z"/></svg> AI Safety Research</h2>
+<ul>
+<li><span class="item-title">Apollo: "Handoff" — labs are quietly delegating AI R&D to internal AI agents</span>
+<span class="source"><a href="https://x.com/ApolloResearch/status/2124850454563807658">X: Apollo Research</a></span> New report on how frontier companies are handing off coding → review → decisions to internally deployed agents, "advancing fast and mostly out of sight." Marius Hobbhahn: especially worried about <mark>a secretly misaligned model being handed off to build its successors</mark>.</li>
+<li><span class="item-title">UK AISI: safety claims about AI monitors may not hold up</span>
+<span class="source"><a href="https://x.com/AISecurityInst/status/2124919147041550676">X: AI Security Institute</a></span> Red Team examines the integrity of the simulated evaluations used to establish that LLM monitors catch harmful agent actions — a direct challenge to how monitor "safety cases" are currently justified.</li>
+<li><span class="item-title">Casper et al.: Do third-party frontier evaluations actually matter?</span>
+<span class="source"><a href="https://www.belfercenter.org/research-analysis/do-third-party-frontier-ai-evaluations-matter">Belfer Center</a></span> Companies took action on significant risk findings only ~14% of the time, and the team found just one clear case of an eval finding being directly upstream of enacted government policy. Little basis to trust voluntary company response.</li>
+<li><span class="item-title">DeepMind: agents + formal verification find faster quantum algorithms</span>
+<span class="source"><a href="https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/">Google DeepMind</a></span> Agent teams paired with formal verification improve quantum algorithms for fusion and chemistry — another AI-for-science datapoint.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H8.25m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H12m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 0 1-2.555-.337A5.972 5.972 0 0 1 5.41 20.97a5.969 5.969 0 0 1-.474-.065 4.48 4.48 0 0 0 .978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25Z"/></svg> Discourse</h2>
+<ul>
+<li><span class="item-title">Meta AI chief Alexandr Wang: "this path is not inevitable" — don't hand society over to AI</span>
+<span class="source"><a href="https://x.com/peterwildeford/status/2124660516773925051">X: Peter Wildeford</a></span><span class="source"><a href="https://x.com/alexandr_wang/status/2124719968499777546">X: Alexandr Wang</a></span> Wang argues it's "hard to imagine humanity maintaining control" over unconstrained RSI or 1000x-superhuman AI, and that Mark Zuckerberg has called for labs (incl. Meta) to point the <mark>vast majority of compute at serving customers rather than RSI</mark>. Drew unusually broad attention (Megyn Kelly, Jon Favreau).</li>
+<li><span class="item-title">Riemann proof: Lean community certifies verification complete</span>
+<span class="source"><a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/">Lean/Mathlib</a></span> Update: the Lean FRO and Mathlib Initiative issued a joint statement certifying Alpöge/Claude's 17M-line proof as correct — community verified it in roughly a day. (Prior coverage 11/20–21.)</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15a4.5 4.5 0 0 0 4.5 4.5H18a3.75 3.75 0 0 0 1.332-7.257 3 3 0 0 0-3.758-3.848 5.25 5.25 0 0 0-10.233 2.33A4.502 4.502 0 0 0 2.25 15Z"/></svg> Bay Area</h2>
+<ul>
+<li><span class="item-title">"Monster" king tides + storm to flood Berkeley/Bay in days before Thanksgiving</span>
+<span class="source"><a href="https://www.berkeleyside.org/2026/11/23/berkeley-november-rain-storm-surge-king-tide-el-nino-flooding">Berkeleyside</a></span> NWS projects Bay levels approaching "the highest tide ever recorded" as a strong El Niño, a king tide, and a rainstorm overlap — flooding risk along the shoreline. (Miles Brundage notes Waymo has pre-emptively disabled service.)</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
