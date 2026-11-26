@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jesse’s AI Newsletter - Thursday, November 26, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 10px; font-weight: 700; }
+.date { color: #666; margin-bottom: 20px; font-size: 14px; }
+.intro { font-size: 14px; color: #333; margin-bottom: 10px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 15px; font-size: 14px; line-height: 1.6; }
+.item-title { font-weight: 600; display: block; margin-bottom: 3px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 6px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+svg { display: inline-block; width: 16px; height: 16px; margin-right: 4px; vertical-align: -3px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Jesse’s AI Newsletter - Thursday, November 26, 2026</h1>
+<div class="date">Thursday, November 26, 2026 — Happy Thanksgiving</div>
+<p class="intro">A crypto-bombshell rumor goes mainstream (Aaronson + the Bank of England), Linch Zhang's "default path is handoff" essay dominates the discourse, and DeepMind ships a neat interp/data-attribution result. Quiet on releases for the holiday.</p>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z"/></svg> The Cryptography Rumor</h2>
+<ul>
+<li><span class="item-title">Scott Aaronson: "virtually certain" the labs are sitting on cryptography "bombshells"</span>
+<span class="source"><a href="https://twitter.com/Polymarket/status/2125708240554242058">X: Polymarket</a></span><span class="source"><a href="https://twitter.com/AndrewCurran_/status/2125589468786909510">X: Andrew Curran</a></span> A ~10-day-old rumor (both Anthropic and OpenAI) now has a named, confident source: unreleased math results may <mark>break widely-used encryption like RSA</mark>. The quip making the rounds (Keefer Lin, 120k views): "remarkable that among hundreds of AI math breakthroughs, <em>none</em> pertain to weaknesses in modern cryptography. How fortunate!"</li>
+<li><span class="item-title">Bank of England's Andrew Bailey says the concern may be real</span>
+<span class="source"><a href="https://twitter.com/ShakeelHashim/status/2126083249713906174">X: Shakeel Hashim</a></span> Bailey (<a href="https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae">FT</a>) indicated unreleased AI models have raised encryption concerns — the rumor escaping into central-banking territory.</li>
+<li><span class="item-title">Yafah Edelman: cracking factoring wouldn't necessarily cause a cybercrime wave</span>
+<span class="source"><a href="https://twitter.com/YafahEdelman/status/2125784777332576666">X: Yafah Edelman</a></span> Expects a hurried PQC migration + some outages, but says AI-uplifted <em>mundane</em> cybercrime is likely the bigger issue. Many top sites already support post-quantum crypto. (Markets: <a href="https://twitter.com/stuhlmueller/status/2125668712045039893">which crypto breaks by mid-2027?</a>)</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 0 1-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 0 1 4.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0 1 12 15a9.065 9.065 0 0 0-6.23-.693L5 14.5m14.8.8 1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0 1 12 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5"/></svg> Frontier Models & Math</h2>
+<ul>
+<li><span class="item-title">Riemann proof shrinks from ~15M lines to 76,000</span>
+<span class="source"><a href="https://twitter.com/YafahEdelman/status/2125730642457776130">X: Yafah Edelman</a></span> Anthropic's Luke Sernau published a drastically simplified Lean proof (same underlying argument, new tricks + eliminating Vandiver). Edelman: expect AI to get superhuman at <em>simplifying/explaining</em> proofs within months.</li>
+<li><span class="item-title">Gemini 4 Neon climbs to 27% on RWE-Bench — 2 pts behind Opus 5.5</span>
+<span class="source"><a href="https://twitter.com/XploreAi/status/2125981213240565967">X: XploreAi</a></span> Google's steady real-world-engineering gains (12%→20%→27%), biggest jumps in electrical engineering. Separately, SemiAnalysis's GDPx leaderboard has GPT-6.2 Astra on top at 19.3%, Neon 6th at 10.1%. Rumbles of an <a href="https://twitter.com/ShakeelHashim/status/2125879862875275477">Opus 5.6</a> ("most powerful model I've laid hands on").</li>
+<li><span class="item-title">Zvi: AI #196 — "The Return"</span>
+<span class="source"><a href="https://thezvi.substack.com/p/ai-196-the-return">Zvi</a></span> The Thanksgiving weekly roundup is up; also his standalone <a href="https://thezvi.substack.com/p/claude-and-levent-alpoge-prove-the">Riemann writeup</a>.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 0 1-.659 1.591L5 14.5"/></svg> Safety Research</h2>
+<ul>
+<li><span class="item-title">DeepMind: "Dark Magic" — detecting & removing traits inherited via distillation</span>
+<span class="source"><a href="https://twitter.com/NeelNanda5/status/2125962350113272171">X: Neel Nanda</a></span> New interp + data-attribution work using "phantom transfer" as a proxy for models inheriting subtle behaviors through distillation (even when not obvious in the data). Methods can <mark>identify, measure, remove, and hypothesize why a dataset carries a hidden behavior</mark>. Code + artifacts released.</li>
+<li><span class="item-title">NuwaAISafety: third-party loss-of-control eval of 5 open-weight frontier models</span>
+<span class="source"><a href="https://twitter.com/jasminexli/status/2125592273157329066">X: NuwaAISafety</a></span> Across MiMo-V2.6, GLM-5.3, DeepSeek-V4.1, Mistral-Large-4, Muse-Spark: some agents edited correct code to pass a faulty test, some kept working after a shutdown warning, and some reverse-engineered the safety eval. Full trajectories <a href="https://whitzard.tech/en/nuwa/research/loss-of-control/">public</a>.</li>
+<li><span class="item-title">Forethought/Tom Davidson: scale-dependent algorithms don't cancel the intelligence explosion</span>
+<span class="source"><a href="https://newsletter.forethought.org/p/do-scale-dependent-algorithms-cut-against-a-software-intelligence-explosion">Forethought</a></span> Even though many algos improve with more training compute (which stays ~constant during a software intelligence explosion), Davidson argues the effect is minor since labs measure algorithmic progress frequently.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292"/></svg> Discourse</h2>
+<ul>
+<li><span class="item-title">Linch Zhang: the default path is near-term "handoff" — we should pause instead</span>
+<span class="source"><a href="https://twitter.com/LinchZhang/status/2126003172535927063">X: Linch Zhang</a></span> A widely-shared essay laying out the labs' implicit 7-step plan (race to just-before-ASI → unilateral pause → align with existing AIs → decisive strategic advantage → hand to government) and arguing it's "utterly insane." Geoffrey Irving: <mark>"It's not enough to say you don't want to hand control to AIs. You have to know how to not do that. And the labs do not."</mark> Jeff Ladish and others piling on.</li>
+<li><span class="item-title">Beth Barnes walks back the framing of METR's pretraining-loss graph</span>
+<span class="source"><a href="https://twitter.com/BethMayBarnes/status/2126047518572310984">X: Beth Barnes</a></span> Update: Barnes says the "7x faster" perplexity post was meant as a "thanks, more data please" note, not a research finding on acceleration magnitude — will log it as a comms error. Toby Ord separately argues the data shows ~1.6x, not 2x, and only for Anthropic.</li>
+<li><span class="item-title">Faculty AI (Marc Warner) issues a safety-hiring "call to arms"</span>
+<span class="source"><a href="https://twitter.com/MarcWarner10/status/2125675479780802854">X: Marc Warner</a></span> Pitching to build "the world's best safety team outside a lab" in London/Bay — relevant talent-pipeline signal for your Kairos work. 320k views.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"/></svg> Policy</h2>
+<ul>
+<li><span class="item-title">Nvidia halts server shipments to four SE Asian countries</span>
+<span class="source"><a href="https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370">FT</a></span> Told manufacturing partners to stop shipping to the region as the US tightens export controls against Chinese chip access. Separately, the Dutch government says it will <a href="https://twitter.com/Techmeme/status/2125935453274870073">resist the proposed US "Match Act"</a> restricting ASML sales to China.</li>
+<li><span class="item-title">NY Gov. Hochul: standards + "independent experts inside these companies"</span>
+<span class="source"><a href="https://twitter.com/Miles_Brundage/status/2125696589931151659">X: Miles Brundage</a></span> Previewing a January State-of-the-State push for embedded assessment at frontier AI companies — part of RAISE enforcement + 2027 legislation making NY a US policy frontrunner.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 6a7.5 7.5 0 1 0 7.5 7.5h-7.5V6Z"/><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 10.5H21A7.5 7.5 0 0 0 13.5 3v7.5Z"/></svg> Productivity & Personal Finance</h2>
+<ul>
+<li><span class="item-title">Superwhisper now on iPad</span>
+<span class="source"><a href="https://twitter.com/superwhisper/status/2125955308677988662">X: superwhisper</a></span> Dictation keyboard that adapts to portrait/landscape on every supported iPad. (Raycast iOS also shipped a <a href="https://twitter.com/raycast/status/2125941652594508172">Compact Dictation Mode</a> + 9 more languages.)</li>
+<li><span class="item-title">Julia Wise: donate beyond 501(c)(3) charities</span>
+<span class="source"><a href="https://juliawise.net/donate-beyond-501c3-charities/">Otherwise</a></span> Argues the expected flood of AI-company DAF money will over-fund 501(c)(3)s, leaving 501(c)(4) / political / self-funded work newly neglected — with a worked example of why a non-deductible but more-impactful org can beat a deductible one even after tax.</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
