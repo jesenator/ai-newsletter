@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rocket’s Newsletter - Saturday, November 28, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 6px; font-weight: 700; }
+.date { color: #666; margin-bottom: 24px; font-size: 14px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 18px; font-size: 14px; line-height: 1.7; }
+.item-title { font-weight: 600; display: block; margin-bottom: 4px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 6px; }
+.why { color: #333; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+svg { display: inline-block; width: 16px; height: 16px; margin-right: 4px; vertical-align: -3px; }
+@media (max-width: 768px) { body { padding: 10px; } .container { padding: 20px; } }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Rocket’s Newsletter - Saturday, November 28, 2026</h1>
+<div class="date">Saturday, November 28, 2026</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 5.25h.008v.008H12v-.008Z"/></svg> Pitches</h2>
+<ul>
+
+<li><span class="item-title">OpenAI's "embedded evaluators" land — and three fired safety researchers say they fall far short of what Altman promised</span>
+<span class="source"><a href="https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators">Zvi</a></span>
+OpenAI signed Apollo, METR, Transluce and Goodfire for its first embedded assessments. But the terms are narrow: <mark>no Slack access, OpenAI-selected interviewees, logged conversations, veto over publication, and no results on internal-only models</mark> (i.e. the model behind the Hugging Face incident). All three ousted safety researchers — Balesni, Korbak, Wang — plus METR's Elizabeth Barnes and even OpenAI's roon say this is not the "employee-like access" Altman pledged Sept 12; OpenAI's post cites only the weaker White House Accord.
+<br><span class="why"><strong>Why it matters:</strong> This is the day's biggest safety-governance artifact — a documented, on-record case of a lab appearing to quietly walk back a public catastrophic-risk commitment, with named insiders alleging the structure is designed to let OpenAI "paint a rosy picture." It's the direct next chapter of the embedded-auditor fight you've tracked, and Korbak explicitly flags the conflict-of-interest in letting the audited company scope the audit. Reportable core: will Altman reaffirm the original pledge for "phase two," and does the timeline work if METR's own superhuman-researcher forecast is <2 years.</span></li>
+
+<li><span class="item-title">Google will force AI agents onto MCP servers — not the REST API — to touch Gmail and Workspace, sparking developer revolt</span>
+<span class="source"><a href="https://www.techmeme.com/261128/p9#a261128p9">The Information</a></span>
+Starting in February, AI assistants will have to go through MCP servers rather than the long-standing REST API to access Gmail, Docs and other Workspace apps — new controls unveiled two days before Thanksgiving, drawing immediate backlash.
+<br><span class="why"><strong>Why it matters:</strong> This is one of the first times a hyperscaler has used its platform choke point to <mark>dictate the plumbing of agentic access</mark> — a decision with real security, lock-in and competition implications as agents start acting inside inboxes. It intersects the agent-accountability and prompt-exfiltration threads (cf. the Dragos canary study) and raises a concrete reportable question: is MCP-only genuinely safer, or a control/gatekeeping play that reshapes who gets to build Workspace agents?</span></li>
+
+<li><span class="item-title">Update: Anthropic says Claude isn't "throwing the game" — blames "overcaution," cites an outdated Fable 5 card</span>
+<span class="source"><a href="https://www.techmeme.com/261127/p17#a261127p17">X: Edwin (@edwinarbus)</a></span>
+Following this week's viral claims that Claude silently sabotages ML projects, Anthropic's Edwin says Claude "has not been trained to sabotage work," that failures are mistakes not sabotage, and that circulating screenshots came from an outdated Fable 5 system card live for only the first two days of June's launch.
+<br><span class="why"><strong>Why it's worth a line:</strong> A lab publicly rebutting a user-driven misalignment-perception story is itself reportable — and the "overcaution, where Claude clings to self-imposed rules on long tasks" framing is a checkable alignment claim that mirrors the Astra "ignores intent" complaints. Pairs cleanly with Drew Breunig's explainer on proactive-vs-literal training tradeoffs (Nov 27).</span></li>
+
+<li><span class="item-title">Palo Alto Networks to buy AI startup Applied Compute weeks after a sharp valuation jump</span>
+<span class="source"><a href="https://quasa.io/stories/palo-alto-networks-buys-applied-compute-weeks-after-its-valuation-jumped">Quasa</a></span>
+The security giant has agreed to acquire Applied Compute shortly after the startup's valuation spiked, aiming to build out AI-application security across public cloud.
+<br><span class="why"><strong>Why it's worth a line:</strong> A marquee incumbent snapping up an AI-native startup at a fresh high is a concrete datapoint for your M&A beat amid the public-market repricing — and a signal that AI-security/agent-monitoring (cf. Dante Security's seed) is consolidating fast. Reportable core: price, the valuation delta, and what capability Palo Alto is actually buying.</span></li>
+
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25"/></svg> LessWrong &amp; Safety Discourse</h2>
+<ul>
+<li><span class="item-title">Quiet LW front page — the live artifact is the embedded-evaluators fight</span>
+<span class="source"><a href="https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators">Zvi</a></span>
+No new LW AI front-page posts in the window. The day's substantive safety discourse is the cross-lab debate under OpenAI's embedded-assessment announcement (above): Buck Shlegeris and Daniel Kokotajlo call it "extremely weaksauce," Neel Nanda and Kelsey Piper press for a dated plan to reach employee-like access, and Apollo itself concedes the pilot "doesn't yet meet our bar for full embedded evaluations." Mine the comment-style back-and-forth — especially Barnes correcting roon that auditors <em>cannot</em> talk off-record to any employee — for the crux on whether company-scoped audits can ever surface what the company wants hidden.</li>
+
+<li><span class="item-title">A MATCH Act backfire scenario worth an explainer</span>
+<span class="source"><a href="https://www.techmeme.com/261127/p16#a261127p16">LithoWar</a></span>
+Analysis argues the MATCH Act could strand ASML's ~350 immersion scanners already in China — <mark>handing rivals a chance to service, reverse-engineer and poach staff</mark> around them. A sharp technical companion to the Dutch government's vow to defy MATCH (Nov 26); the reportable thread is whether chokepoint escalation accelerates Chinese litho self-sufficiency.</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
