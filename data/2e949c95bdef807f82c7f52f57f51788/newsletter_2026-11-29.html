@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jesse’s AI Newsletter - Sunday, November 29, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 10px; font-weight: 700; }
+.date { color: #666; margin-bottom: 20px; font-size: 14px; }
+.intro { font-size: 14px; color: #333; margin-bottom: 20px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 15px; font-size: 14px; line-height: 1.6; }
+.item-title { font-weight: 600; display: block; margin-bottom: 3px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 6px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+svg { display: inline-block; width: 16px; height: 16px; margin-right: 4px; vertical-align: -3px; }
+@media (max-width: 768px) { body { padding: 10px; } .container { padding: 20px; } }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Jesse’s AI Newsletter - Sunday, November 29, 2026</h1>
+<div class="date">Sunday, November 29, 2026</div>
+
+<div class="intro">The week's crypto rumor crystallizes: cryptographers have stood up a formal incident-review body and a disclosure appears imminent. Plus the Dwarkesh/Kokotajlo/Ege episode dominates discourse, Vitalik responds to Scott on "Plan C," and new polling says people reject even AI's rosy visions.</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z" /></svg> Cryptography Bombshell Goes Formal</h2>
+<ul>
+<li><span class="item-title">Cryptographers launch a "Cryptography Incident Review Group" — disclosure looks imminent</span>
+<span class="source"><a href="https://cirg.org/">CIRG</a></span> <span class="source"><a href="https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/">CyberScoop</a></span> <span class="source"><a href="https://x.com/sweis/status/2126956656768799014">X: Steve Weis</a></span> A new 21-member independent body (lattice/ZK/PQC experts) went live with a <mark>"Forthcoming statement" placeholder</mark>. Announced by Anthropic engineer Steve Weis (who factored an 896-bit RSA key with Claude in Sept), though he stresses it's not an Anthropic group. Weis's bare link post hit 3.8M views.</li>
+<li><span class="item-title">Andrew Curran: Anthropic presented a cryptanalysis breakthrough at a closed MIT CSAIL workshop Nov 17</span>
+<span class="source"><a href="https://x.com/AndrewCurran_/status/2127127873802911864">X: Andrew Curran</a></span> All 14 named academic organizers of the "Lattice Frontier Workshop" are founding CIRG members. A scheduled panel "Understanding the Anthropic results" was scrubbed to just "Discussion." Curran expects an announcement <mark>as early as Monday</mark>, reading it as an advance in lattice cryptanalysis that shifts the state of the art without yet a practical attack (352k views).</li>
+<li><span class="item-title">Vinod Vaikuntanathan (MIT): "the future of cryptography cannot depend solely on the hope that our assumptions survive AI"</span>
+<span class="source"><a href="https://x.com/Vinod_MIT/status/2126766988085395936">X: Vinod_MIT</a></span> Workshop host notes LWE (unstructured lattices) and Ring-LWE have very different hardness landscapes. Coinbase, meanwhile, says it sees <a href="https://www.coinbase.com/blog/ai-and-cryptography-what-we-know-and-how-we-protect-client-assets">no actionable evidence</a> of an immediate practical RSA break. (Builds on the 11/24–26 rumor coverage; now with named sources + a formal body.)</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 15.75l-1.5 1.5m0 0l-1.5-1.5m1.5 1.5V3m8.25 3l1.5-1.5m0 0l1.5 1.5m-1.5-1.5v12.75" /></svg> Timelines Discourse</h2>
+<ul>
+<li><span class="item-title">Dwarkesh × Kokotajlo × Ege Erdil: the "long-timelines guy" still gives 20% to superintelligence by 2029</span>
+<span class="source"><a href="https://x.com/dwarkesh_sp/status/2126384053444288995">X: Dwarkesh Patel</a></span> Expected a debate, got broad agreement: the crux is just how likely an intelligence explosion yields superhuman-expert AI before 2029 (Ege ~20%, Daniel >50%). Both agree the situation is "crazy enough" to need a real plan, and that the US should stop antagonizing China if a treaty may be needed. The <mark>"20% is the slow take" framing</mark> went widely shared (Wiblin's gag hit 50k views; @jfonsecarivera 3k+).</li>
+<li><span class="item-title">Vitalik Buterin: "Contra Scott on SURA"</span>
+<span class="source"><a href="https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html">vitalik.eth.limo</a></span> <span class="source"><a href="https://x.com/VitalikButerin/status/2126600301142765627">X: Vitalik</a></span> Scott-length rebuttal of "Plan C" and of the "safety through us getting the powerful stuff and no one else being allowed any" framing (285k views, 1.2k likes).</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0z" /></svg> Opinion & Safety Field</h2>
+<ul>
+<li><span class="item-title">New polling: Americans reject AI's positive visions, not just x-risk</span>
+<span class="source"><a href="https://x.com/RuxandraTeslo/status/2126811978249466200">X: Ruxandra Teslo</a></span> Large majorities oppose a world without work (65%), view an AI-run future negatively (67%), and oppose legal rights for AI (72%). PauseAI cites a separate figure that <mark>55% would push a button to stop AI advancing</mark>. David Krueger: "Very interesting."</li>
+<li><span class="item-title">AI safety hiring crunch flares up again — relevant to Kairos talent work</span>
+<span class="source"><a href="https://x.com/MariusHobbhahn/status/2126963723554201690">X: Marius Hobbhahn</a></span> After a job-seeker (@unsuriously) described 1.5 years of fellowships and research but no hire, Hobbhahn called it "a big failure of the community to not absorb more talent well" and walked back his earlier "just switch now" tweet. PauseAI's note: most people won't get a paid AIS job no matter how hard they try, but 100+ non-job ways to help exist.</li>
+<li><span class="item-title">Zvi: Monthly Roundup #48 (November 2026)</span>
+<span class="source"><a href="https://thezvi.substack.com/p/monthly-roundup-48-november-2026">Zvi</a></span> The non-AI grab-bag is up — pricing psychology, "friction-dependent systems breaking down" as AI agents flood commerce, and a plug for running below 80% capacity (Slack).</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
