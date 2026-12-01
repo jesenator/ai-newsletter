@@ -1,8 +1,11 @@
 name: Daily Newsletter
+run-name: Daily Newsletter (${{ inputs.trigger || github.event_name }})
 
 on:
   schedule:
-    # 5:52 AM PST = 13:52 UTC (will be 6:52 AM during daylight saving)
+    # Backup only. The Cloudflare Worker in trigger/ starts the real run at 13:52 UTC
+    # (5:52 AM PST / 6:52 AM PDT), because GitHub's schedule fires hours late.
+    # This run skips itself if a Cloudflare-triggered run already succeeded today.
     - cron: '52 13 * * *'
   workflow_dispatch:
     inputs:
@@ -13,12 +16,36 @@ on:
         description: 'Run test newsletters instead of active'
         type: boolean
         default: false
+      trigger:
+        description: 'What started this run (the Cloudflare cron sends "cloudflare")'
+        required: false
+        default: 'manual'
 
 permissions:
   contents: write
+  actions: read
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "skip=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          # Start of today in Pacific time, as UTC
+          since=$(date -u -d "TZ=\"America/Los_Angeles\" $(TZ=America/Los_Angeles date +%Y-%m-%d) 00:00" +%Y-%m-%dT%H:%M:%SZ)
+          n=$(gh api "repos/${{ github.repository }}/actions/workflows/newsletter.yml/runs?event=workflow_dispatch&status=success&created=>=$since" \
+            --jq '[.workflow_runs[] | select(.display_title == "Daily Newsletter (cloudflare)")] | length')
+          echo "Cloudflare-triggered successful runs since $since: $n"
+          if [ "$n" -gt 0 ]; then echo "skip=true" >> "$GITHUB_OUTPUT"; else echo "skip=false" >> "$GITHUB_OUTPUT"; fi
+
   send-newsletter:
+    needs: check
+    if: needs.check.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
 

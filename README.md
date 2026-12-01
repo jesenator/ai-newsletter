@@ -14,7 +14,7 @@ Automated personalized AI newsletter using an LLM agent with web search tools. C
    - `NOTION_SUBSCRIBERS_DB_ID` - ID of the subscribers database
    - `FROM_EMAIL` - sender address
    - `REPLY_TO_EMAIL` - reply-to address
-3. The workflow runs daily at 7 AM PST. You can also trigger it manually from the Actions tab.
+3. A Cloudflare Worker (`trigger/`) starts the workflow daily at 5:52 AM PST, because GitHub's own schedule fires hours late. The GitHub schedule stays on as a backup. You can also trigger it manually from the Actions tab.
 
 ## Local Development
 

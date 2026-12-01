@@ -1,0 +1,11 @@
+name = "ai-newsletter-trigger"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = false  # no public URL; it only runs on the cron below
+
+[triggers]
+# 13:52 UTC = 5:52am PST / 6:52am PDT (same time the GitHub schedule targets)
+crons = ["52 13 * * *"]
+
+# Secret (set with `wrangler secret put GITHUB_TOKEN`, never committed):
+#   GITHUB_TOKEN: fine-grained token, only jesenator/ai-newsletter, Actions: read & write
