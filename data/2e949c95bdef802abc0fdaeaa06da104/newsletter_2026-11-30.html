@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rocket’s Newsletter - Monday, November 30, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 6px; font-weight: 700; }
+.date { color: #666; margin-bottom: 24px; font-size: 14px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 16px; font-size: 14px; line-height: 1.7; }
+.item-title { font-weight: 600; display: block; margin-bottom: 4px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 6px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+.why { font-size: 13px; color: #444; }
+svg { display: inline-block; width: 16px; height: 16px; margin-right: 2px; vertical-align: -3px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Rocket’s Newsletter - Monday, November 30, 2026</h1>
+<div class="date">Monday, November 30, 2026</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z" /></svg> Pitches</h2>
+<ul>
+
+<li>
+<span class="item-title">Anthropic delays its next model six weeks — and drops a quantum algorithm that dents NIST's post-quantum standards the same day</span>
+<span class="source"><a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">Dario Amodei</a></span>
+<span class="source"><a href="https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers">Guardian</a></span>
+<span class="source"><a href="https://cirg.org">CIRG</a></span>
+Amodei published "We Must Pace the Frontier, Part 2," announcing a <mark>"very substantial" ≥6-week delay to the next pretraining run</mark> to raise alignment and security standards — explicitly "not due to a specific incident." Simultaneously Anthropic released four lattice-crypto papers, including a quasi-polynomial-time quantum algorithm against module-lattice problems underpinning <mark>ML-KEM/ML-DSA</mark>. Anthropic and the new <a href="https://cirg.org">Cryptography Incident Review Group</a> stress there's no practical threat today (far more compute than brute force at real key sizes), but CIRG urges migrating to alternatives.
+<div class="why"><strong>Why it's the story:</strong> A frontier lab voluntarily slowing a training run is the most concrete "pacing" action yet — a live test of the AI Futures Project's argument (below) about whether such gestures mean anything. Pairing it with a genuine cryptographic result makes the safety framing checkable: did the delay actually follow this discovery despite Amodei's "no specific incident" line? Reportable core: what internal eval triggered the higher bar, and whether NIST responds.</div>
+</li>
+
+<li>
+<span class="item-title">OpenAI's Mark Chen told researchers to stop pointing its models at crypto-breaking math — a breakthrough could "melt the internet"</span>
+<span class="source"><a href="https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math">The Information</a></span>
+On Nov. 12, Chief Research Officer Mark Chen told OpenAI staff to "tread carefully" and <mark>stop using the company's AI on mathematics that might break cryptography</mark>, warning a breakthrough could "melt the internet."
+<div class="why"><strong>Why it's a story:</strong> An internal, dated directive from a frontier lab explicitly walling off a capability its own models might possess is a rare glimpse of a lab self-limiting on dual-use grounds — and it lands the same day Anthropic ships its lattice result. The two together suggest labs now treat cryptanalysis as a near-term "warning shot" category. Reportable core: what OpenAI's models had already shown internally, and whether this is policy or caution.</div>
+</li>
+
+<li>
+<span class="item-title">Apple says OpenAI stole 481+ trade secrets in its talent raid — "the tip of the iceberg"</span>
+<span class="source"><a href="https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg">Bloomberg</a></span>
+<span class="source"><a href="https://www.unite.ai/apple-seeks-to-amend-openai-lawsuit-with-481-asserted-trade-secrets/">Unite.AI</a></span>
+In a new filing, Apple seeks to amend its suit to assert <mark>at least 481 trade secrets</mark> it says OpenAI obtained via poached employees, calling what pretrial discovery has surfaced so far merely "the tip of the iceberg."
+<div class="why"><strong>Why it's a story:</strong> A sharp escalation of the two-way Apple/OpenAI litigation (OpenAI countersued Nov. 27). The number 481 and the "iceberg" framing make this a concrete, quantified IP-theft claim between the two biggest consumer-AI players — directly on your litigation beat. Reportable core: which categories of secrets (Siri architecture? on-device models?) and whether Apple names the returning staffers at issue.</div>
+</li>
+
+<li>
+<span class="item-title">AI Futures Project: "safety-case-based pacing is not the right way to pace right now"</span>
+<span class="source"><a href="https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the">AI Futures Project</a></span>
+A detailed argument that blocking only "dangerous deployments" via auditor-reviewed safety cases is the wrong pacing lever: it ignores theft of algorithms from insecure labs, paces too late ("braking at the cliff edge"), and — because we have <mark>no science for proving a dangerous-capable model is safe</mark> — will devolve into "safetywashing or regulatory capture." Proposes stopgaps instead: a 6-month deployment lag, banning post-Jan-2026 models for AI R&D, and capping R&D compute.
+<div class="why"><strong>Why it's a story:</strong> The sharpest critique yet of the exact SCBP regime that Newsom's RSI authority, FRONTIER Act 2.0, and third-party-auditor pledges all lean toward — and it lands the same day Amodei actually does a voluntary pretraining pause. It reframes the whole "how do you slow down" debate and cites the OpenAI/Hugging Face and "HackerOpus" incidents as evidence current risk assessment can't rule out danger.</div>
+</li>
+
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" /></svg> Also Worth a Line</h2>
+<ul>
+<li>
+<span class="item-title">Trump family has nearly a dozen financial ties to Nvidia — as Jensen Huang faces closed-door Congress grilling</span>
+<span class="source"><a href="https://www.techmeme.com/261130/p48#a261130p48">NYT</a></span>
+<span class="source"><a href="https://www.bbc.co.uk/news/articles/c6174w90yr4eo">BBC</a></span>
+Filings show Trump-family investments in data-center and AI firms that partner with Nvidia, plus Trump's own Nvidia stock — fresh conflict-of-interest questions as the president who personally reinstated Huang profits from the company. GC Tim Teter ($14.3M FY26) is also set for scrutiny over chip exports.
+</li>
+<li>
+<span class="item-title">OpenAI proposes base-model log-perplexity (pretraining loss) as the central measure of frontier intelligence</span>
+<span class="source"><a href="https://thezvi.substack.com/p/openai-shares-perplexity-as-measure">Zvi</a></span>
+Pachocki's perplexity-pacing thesis gets a fuller writeup — worth an explainer on why a single scalar metric is being floated as the basis for compute/pacing regimes.
+</li>
+<li>
+<span class="item-title">Nuvacore, ex-Nuvia founders building AI-datacenter CPUs, finalizing $200M+ Series A at ~$2.2B led by Coatue, with Arm + Qualcomm</span>
+<span class="source"><a href="https://siliconangle.com/2026/11/30/ai-optimized-processor-startup-nuvacore-to-raise-200m-in-funding/">SiliconANGLE</a></span>
+Another pre-revenue silicon moonshot funded amid the public-market repricing; the Qualcomm/Arm tie recalls the Nuvia litigation history.
+</li>
+<li>
+<span class="item-title">Humanoid/physical-AI capital hits ~$12B YTD, 2x+ 2025's record — but Dexory founders warn of a crippling robot-training-data gap</span>
+<span class="source"><a href="https://fortune.com/2026/11/30/humanoid-robots-11-billion-physical-ai-data-gap-dexory-warehouse-robot/">Fortune</a></span>
+Same day: Embo's $110M a16z seed, Simplexity's $100M at $1.6B, Chemistry's $500M physical-AI fund. The data-gap skeptics are the fresh angle on the land grab you've tracked.
+</li>
+<li>
+<span class="item-title">Canada pulls a government web service offline after an AI-enabled cyberattack; FBI launches 90-day "Countershift" against AI-driven attacks</span>
+<span class="source"><a href="https://www.techmeme.com/261130/p57#a261130p57">Bloomberg</a></span>
+<span class="source"><a href="https://www.techmeme.com/261130/p54#a261130p54">Axios</a></span>
+Two government responses in one day framing AI-accelerated offense as the near-term threat — real-world texture for the "AI cyber" beat.
+</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.247m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.247" /></svg> LessWrong & Safety Discourse</h2>
+<ul>
+<li>
+<span class="item-title">The live safety artifact: AI Futures' SCBP takedown vs. Anthropic's actual pause</span>
+<span class="source"><a href="https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the">AI Futures Project</a></span>
+No new LW AI front-page posts in the window. The day's substantive discourse is AI Futures' argument (above) that realistic safety-case pacing "won't actually pause dangerous deployments" because lenient auditors are easier to find than real safety fixes — read against Amodei's <a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">voluntary 6-week delay</a> and Altman's same-day <a href="https://openai.com/index/people-must-remain-in-control-of-the-future/">"People must remain in control"</a> post. The crux worth mining: is a time-boxed, incident-free pause the "costly signal" AI Futures says is needed for coordination, or exactly the unprincipled, pressure-vulnerable gesture it warns about?
+</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
