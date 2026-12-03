@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jesse’s AI Newsletter - Thursday, December 03, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 10px; font-weight: 700; }
+.date { color: #666; margin-bottom: 20px; font-size: 14px; }
+.intro { font-size: 14px; color: #333; margin-bottom: 10px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 14px; font-size: 14px; line-height: 1.65; }
+.item-title { font-weight: 600; display: block; margin-bottom: 3px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 6px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+svg { display: inline-block; width: 14px; height: 14px; margin-right: 4px; vertical-align: -2px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Jesse’s AI Newsletter - Thursday, December 03, 2026</h1>
+<div class="date">Thursday, December 03, 2026</div>
+<p class="intro">A new cryptography emergency eclipses last week's anticlimactic lattice result — the NSA and eight tech giants issue coordinated warnings. Plus a sharp AISI monitorability finding, a flurry of tough new AI bills, and Bernie calls AI a national emergency.</p>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z" /></svg> Cryptography Emergency (New Event)</h2>
+<ul>
+<li><span class="item-title">NSA advises immediate transition to post-quantum cryptography</span>
+<span class="source"><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/">NSA</a></span> <span class="source"><a href="https://twitter.com/elonmusk/status/2128358091607642482">X: Elon Musk</a></span> A government advisory urged orgs to migrate off RSA/ECC "as soon as possible." Musk amplified (14M views): <mark>"Older protocols are no longer secure."</mark></li>
+<li><span class="item-title">Eight giants issue a joint statement — and Cloudflare says this is a NEW discovery</span>
+<span class="source"><a href="https://twitter.com/Cloudflare/status/2128331729010115041">X: Cloudflare</a></span> <span class="source"><a href="https://twitter.com/eastdakota/status/2128329678633287903">X: eastdakota</a></span> Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle co-signed. CEO Matthew Prince: "we were briefed on something… it's a big deal" — reportedly a <mark>new result from an unnamed lab, siloed from Anthropic's earlier lattice papers</mark>. Shakeel's read: a major break of standard protocols, with important firms rushing to patch.</li>
+<li><span class="item-title">Vitalik and others blast the "vagueposting"</span>
+<span class="source"><a href="https://twitter.com/VitalikButerin/status/2128284044098220408">X: Vitalik Buterin</a></span> Calls for open-science disclosure or at least naming affected algos. Filippo Valsorda's <a href="https://words.filippo.io/nsa-advisory/">analysis</a> and benjaminmmurphy's <a href="https://twitter.com/benjaminmmurphy/status/2128368710033289662">thread</a> argue the patch window is likely months; cryptographers urge calm (tszzl: "Patch The Planet").</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 0 1 0-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178Z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg> AI Safety Research</h2>
+<ul>
+<li><span class="item-title">UK AISI: AI systems are getting measurably harder to monitor</span>
+<span class="source"><a href="https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor">AISI</a></span> <span class="source"><a href="https://twitter.com/AISecurityInst/status/2128158542381318357">X: AISI</a></span> 12 months of pre-deployment testing shows recent agents can increasingly <mark>solve hard problems with no visible reasoning, control what appears in their CoT, and evade monitors when instructed</mark> — some properties weakening faster than expected.</li>
+<li><span class="item-title">Anthropic stress-testers critique the company's own Risk Reports</span>
+<span class="source"><a href="https://twitter.com/d_m_ziegler/status/2128211817734537709">X: d_m_ziegler</a></span> Ziegler & Hubinger published excerpts from their review of Anthropic's August catastrophic-risk report, probing weaknesses in its safety arguments. Separately, METR's Rajiv Dattani <a href="https://twitter.com/RajivDattani/status/2128239498366710186">released</a> a quantitative catastrophic-risk modeling methodology (Challenger/Three Mile Island analogies).</li>
+<li><span class="item-title">AI Futures Project: perplexity limits as a pacing tool</span>
+<span class="source"><a href="https://blog.aifutures.org/p/analysis-of-limiting-pre-training">AI Futures</a></span> Analyzes Pachocki's pre-training-perplexity cap proposal: net positive but gameable and incurs an algorithmic overhang; better paired with compute reallocation or deployment lags.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m3.75 13.5 10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75Z" /></svg> Scary Demo of the Day</h2>
+<ul>
+<li><span class="item-title">Lumine 2: first generalist agent to finish full-length AAA games</span>
+<span class="source"><a href="https://www.lumine2-ai.org/">lumine2-ai.org</a></span> <span class="source"><a href="https://twitter.com/shostekofsky/status/2128458883878330738">X: shostekofsky</a></span> Plays Genshin Impact end-to-end at human speed — the last gameplay frontier (real-time speed) now cleared. <a href="https://arxiv.org/pdf/2612.02332">Paper</a>.</li>
+<li><span class="item-title">Humanoid-robot production joins the "~3x/year" club</span>
+<span class="source"><a href="https://twitter.com/ChrisPainterYup/status/2128314940624900322">X: Chris Painter</a></span> Epoch data shows humanoids built/year scaling ~3x annually alongside OAI revenue and compute; LLM-based robotic control has improved rapidly in recent months.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v17.25m0 0c-1.472 0-2.882.265-4.185.75M12 20.25c1.472 0 2.882.265 4.185.75M18.75 4.97A48.416 48.416 0 0 0 12 4.5c-2.291 0-4.545.16-6.75.47m13.5 0c1.01.143 2.01.317 3 .52m-3-.52 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.988 5.988 0 0 1-2.031.352 5.988 5.988 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L18.75 4.971Zm-16.5.52c.99-.203 1.99-.377 3-.52m0 0 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.989 5.989 0 0 1-2.031.352 5.989 5.989 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L5.25 4.971Z" /></svg> Policy</h2>
+<ul>
+<li><span class="item-title">A wave of tough new AI bills</span>
+<span class="source"><a href="https://twitter.com/ShakeelHashim/status/2128202544363008123">X: Shakeel Hashim</a></span> The <mark>SAFE AI Act draft would let CAISI effectively ban full RSI and cap capability-growth rates</mark>, embed evaluators in every major lab, and halt deployment if safeguards are inadequate. Also out: Schiff's MONITOR Act (licensing regime) and Trahan's updated FRONTIER Act (Transformer <a href="https://www.transformernews.ai/p/rep-lori-trahan-voters-ai-rules-democrats-democratic-party-frontier">op-ed</a>; GOP counterpart from Rep. Moran <a href="https://www.transformernews.ai/p/rep-nathaniel-moran-republicans-america-ai-kill-switch-china">here</a>).</li>
+<li><span class="item-title">Bernie Sanders declares AI a "national emergency"</span>
+<span class="source"><a href="https://twitter.com/SenSanders/status/2128212932865507726">X: Sen. Sanders</a></span> A lengthy Senate-floor speech demanding a pause on advanced AI and a ban on superintelligence, quoting Hinton, Bengio, Amodei, Christiano and others. ~960k views; wide pickup (TMZ, Megyn Kelly).</li>
+<li><span class="item-title">DeepSeek publishes China's first frontier risk-management policy</span>
+<span class="source"><a href="https://twitter.com/Concordia_AI/status/2128448842144309727">X: Concordia AI</a></span> Covers cyber, bio/chem, manipulation, and loss-of-control — and uniquely runs a separate "safeguard-removed evaluation" for open-weight releases. A signal Chinese industry self-governance is maturing.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 0 1 .865-.501 48.172 48.172 0 0 0 3.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0 0 12 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018Z" /></svg> Discourse</h2>
+<ul>
+<li><span class="item-title">Dwarkesh: labs should deploy any model publicly before using it for RSI</span>
+<span class="source"><a href="https://dwarkesh.com/no-internal-external-gap">dwarkesh.com</a></span> <span class="source"><a href="https://twitter.com/dwarkesh_sp/status/2128219050711134683">X: Dwarkesh Patel</a></span> Argues closing the internal/external gap is the single highest-value move — to enable public alignment iteration and dismantle the Faustian race. "Too dangerous for the public, then too dangerous for RSI." 760k views; Garry Tan and Thomas Larsen endorse.</li>
+<li><span class="item-title">Terence Tao tells Congress we lack basic science of how frontier AI works</span>
+<span class="source"><a href="https://twitter.com/ONagel33303/status/2128051936532525405">X: ONagel</a></span> The Fields Medalist's testimony clip hit 1.16M views amid the week's pacing debate.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m-3-2.818.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" /></svg> Personal Finance / Giving</h2>
+<ul>
+<li><span class="item-title">"Don't Stop Giving: What $100B of AI Money Does to Your Donation"</span>
+<span class="source"><a href="https://forum.effectivealtruism.org/posts/6c3QfsGT6M4opMdLz/don-t-stop-giving-what-usd100b-of-ai-money-does-to-your">EA Forum</a></span> With Anthropic wealth incoming, a power-law model estimates marginal opportunities get ~1.7x worse for global health but <mark>~4.5–10x worse for AI safety and ~13–25x for biosecurity</mark>. Takeaway: less-dilutable giving (political/501(c)(4), lab-adversarial work) and your <em>time</em> now look relatively more valuable.</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
