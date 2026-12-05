@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rocket’s Newsletter - Saturday, December 05, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 6px; font-weight: 700; }
+.date { color: #666; margin-bottom: 24px; font-size: 14px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 16px; font-size: 14px; line-height: 1.7; }
+.item-title { font-weight: 600; display: block; margin-bottom: 4px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 4px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+.why { font-size: 13px; color: #444; }
+svg { display: inline-block; width: 15px; height: 15px; margin-right: 4px; vertical-align: -2px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Rocket’s Newsletter - Saturday, December 05, 2026</h1>
+<div class="date">Saturday, December 05, 2026</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5"/></svg> Pitches</h2>
+<ul>
+
+<li><span class="item-title">OpenAI and Anthropic jointly confirm: their unreleased models found real, non-public weaknesses in internet cryptography — distinct from the lattice papers</span>
+<span class="source"><a href="https://openai.com/index/joint-statement-recent-advances-cryptography">OpenAI</a></span>
+<span class="source"><a href="https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography">Zvi</a></span>
+The two labs now say researchers "separately found weaknesses in some of the cryptography that protects the internet" while testing unreleased models — the actual trigger for the Dec 2 NSA/CISA advisory, and <mark>explicitly separate from Anthropic's published lattice work</mark>. They've restricted access, are not publishing methods or discovery timelines, and are pulling their own PQC migration forward to H1 2027. Zvi assembles the full Nov 25–Dec 5 timeline (Aaronson's "bombshells" post → Hoskinson's hashed title → NSA → Bitcoin crash → Shkreli's P=BQP troll that forced Mark Chen to deny it).
+<br><span class="why"><b>Why it's a story:</b> This is the first on-record, jointly-signed admission that frontier models produced a dual-use cryptanalytic capability serious enough to move the NSA and withhold methods — a cleaner "warning shot" artifact than the lattice papers, and the capstone to the crypto thread this newsletter has tracked since Nov 30. Reportable core: what exactly the models broke, whether it touches deployed ECC/P-256, and the governance precedent of two rivals coordinating non-disclosure with the government.</span></li>
+
+<li><span class="item-title">Huang's full 11-hour transcript drops — "I don't recall" 138×, admits devices with nonpublic Nvidia data sat in a Shanghai room Alice Huang could access, and that he haggled Trump's China cut from 50% to 25%</span>
+<span class="source"><a href="https://www.theguardian.com/technology/2026/dec/04/jensen-huang-transcript-congressional-testimony-released">Guardian</a></span>
+<span class="source"><a href="https://www.techmeme.com/261205/p1">The Information</a></span>
+<span class="source"><a href="https://www.bloomberg.com/news/articles/2026-12-05">Bloomberg</a></span>
+The released transcript shows Huang said "I do not recall" 138 times and "I don't know" 122 times; conceded he left devices with nonpublic info unattended in a Shanghai room Alice Huang had access to (possibly 2024); and described personally negotiating the US government's cut of China chip sales — Trump asked 50%, Huang proposed 15%, settled at 25%. Lawyers tell Bloomberg the testimony is <mark>"a boon for investor lawsuits"</mark> already pending as derivative complaints against Nvidia officers.
+<br><span class="why"><b>Why it's a story:</b> The sworn specifics now exist in a public document, and plaintiffs' lawyers are openly treating it as securities-fraud/derivative ammunition. It converts the scandal from a policy story into live litigation — directly on your beat — and the 25% negotiation detail is a concrete, quotable window into executive-branch improvisation on export policy.</span></li>
+
+<li><span class="item-title">SoftBank quietly bought — then dumped — SkyVault AI's US arm over its Megaspeed ties</span>
+<span class="source"><a href="https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm">The Information</a></span>
+SoftBank acquired the US corporate entity of SkyVault AI — a young data-center firm partly led by a former Megaspeed executive — then divested it as concerns over the Megaspeed connection grew. Megaspeed is the entity at the center of the Nvidia/Alice Huang export scandal and was recently blacklisted.
+<br><span class="why"><b>Why it's a story (your own outlet):</b> A rare look at how the largest AI-infra investor is actively scrubbing Megaspeed exposure from its portfolio — concrete evidence the blacklist is rippling through deal-making and diligence. Reportable core: timing, price, and who else holds SkyVault/Megaspeed-adjacent assets now racing to unwind them. Pairs with Reuters' same-day report that <a href="https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04/">new chip curbs are tightening bank scrutiny of Asian AI data-center financing</a>.</span></li>
+
+<li><span class="item-title">MI6 chief calls for US–China "crisis hotlines" on AI, warns of "broad, complex cyber disruption"</span>
+<span class="source"><a href="https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger">Bloomberg</a></span>
+In a rare public speech, MI6's Blaise Metreweli called the risks from rapid AI advances potentially "catastrophic" and urged emergency communication channels between the West and China — framing the moment as one of "unprecedented danger."
+<br><span class="why"><b>Why it's worth a pitch:</b> A sitting Western intelligence chief publicly adopting the arms-control / "red phone" framing for AI is a notable mainstreaming of loss-of-control and cyber-escalation concerns into the national-security establishment. It lands the same week as the Artex breach and the OpenAI/Anthropic crypto disclosures — a clean hook for connecting frontier-model capability to statecraft, and an explainer on what an AI hotline would even govern.</span></li>
+
+<li><span class="item-title">OpenAI's ad business hit a $3B annualized run rate off Cyber Monday — a month after $2B</span>
+<span class="source"><a href="https://www.techmeme.com/261205/p11">TechCrunch</a></span>
+CFO Sarah Friar says ads "annualized a $3B run rate" over Cyber Monday, up from $2B less than a month earlier, though she cautioned "it will take a bit" to become steady. OpenAI hit ~$50B annualized revenue by end of November — even as a separate <a href="https://fortune.com/2026/12/04/openai-revenue-stagnates-report-gpt-6-2-model/">report says growth is stagnating after GPT-6.2's disappointing debut</a>.
+<br><span class="why"><b>Why it's worth a line:</b> The ad run-rate spike and the "revenue stagnating" report are in tension, and reconciling them is the story — how much of OpenAI's $50B is durable subscription/API vs. nascent, volatile ad spend, as it tries to close a $20B round at $1.25T. A concrete datapoint for whether the consumer-AI business can actually fund the compute buildout.</span></li>
+
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25"/></svg> LessWrong &amp; Safety Discourse</h2>
+<ul>
+<li><span class="item-title">Quiet LW front page — the live artifact is Zvi's crypto post-mortem</span>
+<span class="source"><a href="https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography">Zvi</a></span>
+No new LW AI front-page posts in the window. The day's substantive safety discourse is Zvi's dissection of the cryptography disclosures (above): he credits the "attempt to feel now how you will feel then" framing from the Riemann precedent, criticizes the labs' "vaguepost" communications as needlessly panic-inducing, and stresses the broader lesson — <mark>AI "will figure things out in ways you did not anticipate," handing it capabilities nobody gated for.</mark> Worth mining his section on which "dominoes" (deployed ECC, blockchains) are plausibly next.</li>
+<li><span class="item-title">Update — Zvi's "Being Against Handoverism" debate continues</span>
+<span class="source"><a href="https://thezvi.substack.com/p/being-against-handoverism">Zvi</a></span>
+No major new development beyond Thursday's coverage, but the crux — whether Anthropic's plan is functionally "our AIs take over, for the right reasons" — remains the most active safety-philosophy thread as the pacing/handover argument spills across X and LW comments.</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>

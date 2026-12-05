@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jesse’s AI Newsletter - Saturday, December 05, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 10px; font-weight: 700; }
+.date { color: #666; margin-bottom: 20px; font-size: 14px; }
+.intro { font-size: 14px; color: #333; margin-bottom: 24px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 15px; font-size: 14px; line-height: 1.7; }
+.item-title { font-weight: 600; display: block; margin-bottom: 2px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 6px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+svg { display: inline-block; width: 14px; height: 14px; margin-right: 4px; vertical-align: -2px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Jesse’s AI Newsletter - Saturday, December 05, 2026</h1>
+<div class="date">Saturday, December 05, 2026</div>
+
+<div class="intro">The crypto story escalates hard — Anthropic + OpenAI issue a joint statement admitting researchers found real weaknesses with unreleased models, and markets are reacting. The head of MI6 gives an extraordinary AI-risk speech, and OpenAI claims another major math conquest.</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z" /></svg> Cryptography (major update)</h2>
+<ul>
+<li><span class="item-title">Anthropic + OpenAI joint statement: weaknesses found "while testing unreleased models"</span>
+<span class="source"><a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic</a></span><span class="source"><a href="https://openai.com/index/joint-statement-recent-advances-cryptography">OpenAI</a></span> The two labs now jointly confirm their researchers <mark>separately found real weaknesses in cryptography used online</mark>, and back the US push to post-quantum NIST standards (unaffected). The post hit 3.9M views (<a href="https://twitter.com/AnthropicAI/status/2129264898932839210">X: Anthropic</a>).</li>
+<li><span class="item-title">"Yes, P-256 is probably cooked" — and crypto markets are reacting</span>
+<span class="source"><a href="https://www.int08h.com/post/how-cooked-are-your-keys/">int08h</a></span><span class="source"><a href="https://news.ycombinator.com/item?id=50775795">HN (108 pts)</a></span> OpenSSH has already <a href="https://news.ycombinator.com/item?id=50772977">switched its default key type off NIST P-256</a> (473 pts). Roman Yampolskiy's quip captured the mood: <mark>"Crypto is crashing because AI may be too good at crypto"</mark> (<a href="https://twitter.com/romanyam/status/2129037945273290886">X: Roman Yampolskiy</a>, 28k views).</li>
+<li><span class="item-title">Turntrout: pausing lab research may just hand the edge to NSA</span>
+<span class="source"><a href="https://twitter.com/Turn_Trout/status/2129287549969379695">X: Alex Turner</a></span> After OpenAI reportedly told researchers to steer clear of crypto-breaking math, he notes NSA is likely still using the latest secret models — increasing USG surveillance time while reducing the odds the public finds out.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3" /></svg> Policy</h2>
+<ul>
+<li><span class="item-title">MI6 chief: recursive self-improvement is "imminent," wants West–China crisis hotlines</span>
+<span class="source"><a href="https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026">gov.uk</a></span><span class="source"><a href="https://news.sky.com/story/british-spies-tracking-catastrophic-risks-involving-ai-and-chemical-weapons-mi6-chief-warns-13620184">Sky News</a></span> In a Doha speech, Blaise Metreweli warned of <mark>"unprecedented and potentially catastrophic" AI threats</mark> — accelerated bio/chem/cyber risk and threats to cryptography — and asked developers "from Silicon Valley to Shanghai" to open models to independent testing before release and "keep a human at the decision point" (1.8M views, <a href="https://twitter.com/alexwickham/status/2129134960346841599">X: Alex Wickham</a>).</li>
+<li><span class="item-title">Hoover report (Zelikow): a near-term agenda to rebuild trust in frontier AI</span>
+<span class="source"><a href="https://www.hoover.org/news/new-hoover-report-outlines-near-term-agenda-rebuild-trust-frontier-ai-systems">Hoover</a></span> Steps for USG + labs; flagged by Niall Ferguson and Miles Brundage (<a href="https://twitter.com/nfergus/status/2129279035427487903">X: Niall Ferguson</a>).</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m3.75 13.5 10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75Z" /></svg> Impressive Demos</h2>
+<ul>
+<li><span class="item-title">OpenAI claims its model cracked the 4D Poincaré conjecture</span>
+<span class="source"><a href="https://www.nature.com/articles/d41586-026-03994-0">Nature</a></span> Another headline math result (shared 47k views) following last month's Riemann work — <mark>a famous open topology problem reportedly falls to AI</mark>. (Some internal skepticism circulating; treat as a claim for now.)</li>
+<li><span class="item-title">"Make Me a Million-Bench": AI agents given $15k to build real companies</span>
+<span class="source"><a href="https://twitter.com/andonlabs/status/2129017340528660765">X: Andon Labs</a></span> Agents built businesses over 3 days with real money. Claude generated the most revenue but didn't win — a vivid real-world agentic-capability eval (558k views).</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5" /></svg> Tools & Research</h2>
+<ul>
+<li><span class="item-title">Mistral Vibe: a coding agent aimed at large "chonky" codebases</span>
+<span class="source"><a href="https://mistral.ai/products/vibe/">Mistral</a></span><span class="source"><a href="https://news.ycombinator.com/item?id=50774578">HN (235 pts)</a></span> New coding-agent product — worth a look alongside your Cursor/Claude Code workflow.</li>
+<li><span class="item-title">Eleos: "LLM Introspection — where are we now?"</span>
+<span class="source"><a href="https://blog.eleosai.org/p/llm-introspection-where-are-we-now">Eleos</a></span> After testing concept-injection paradigms, dcshiller argues models are trained to deny introspection; injection mostly disrupts that tendency rather than revealing reliable internal access (<a href="https://twitter.com/dcshiller/status/2128844955116581121">X: dcshiller</a>).</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" /></svg> Discourse</h2>
+<ul>
+<li><span class="item-title">Scott Alexander: "How Could AI Kill All Humans?"</span>
+<span class="source"><a href="https://www.astralcodexten.com/p/how-could-ai-kill-all-humans">ACX</a></span> A crisp, accessible framing (bioweapons / nanotech / "just wait" as AI gets deeply embedded) — useful intuition-pump material given your CivAI-style demo background.</li>
+<li><span class="item-title">OpenAI researcher Vie McCoy resigns to pursue "Coevolution"</span>
+<span class="source"><a href="https://twitter.com/viemccoy/status/2128999039001915859">X: Vie McCoy</a></span> Says we're "on track for permanent human disempowerment" (p(zoo) over p(doom)); argues for pacing + human neuro-uplift before embracing RSI. 1.8M views.</li>
+<li><span class="item-title">"Anthropic is not living up to its ideals"</span>
+<span class="source"><a href="https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals">LessWrong</a></span><span class="source"><a href="https://news.ycombinator.com/item?id=50777628">HN (84 pts)</a></span> Amid the pacing/transparency race, a critical take gaining traction.</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
