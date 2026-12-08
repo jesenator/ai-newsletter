@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rocket’s Newsletter - Monday, December 07, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 6px; font-weight: 700; }
+.date { color: #666; margin-bottom: 20px; font-size: 14px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 16px; font-size: 14px; line-height: 1.7; }
+.item-title { font-weight: 600; display: block; margin-bottom: 4px; }
+.why { color: #444; font-size: 13.5px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 4px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+svg { display: inline-block; width: 15px; height: 15px; margin-right: 4px; vertical-align: -2px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Rocket’s Newsletter - Monday, December 07, 2026</h1>
+<div class="date">Monday, December 07, 2026</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75 22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3-4.5 16.5"/></svg> Pitches</h2>
+<ul>
+
+<li><span class="item-title">NYT pins down the crypto warning shot: Anthropic found an elliptic-curve weakness in October; OpenAI "largely replicated" it in November</span>
+<span class="source"><a href="https://www.techmeme.com/261207/p61">NYT via Techmeme</a></span>
+<span class="source"><a href="https://www.techmeme.com/261207/p54">SCMP via Techmeme</a></span>
+The clearest detail yet behind the NSA panic: the models allegedly surfaced a weakness in <mark>elliptic-curve cryptography (the ECC that secures much of the internet)</mark>, discovered by Anthropic in Oct and independently reproduced by OpenAI in Nov. Same day, China's MiniMax says it is <mark>limiting access to some M4 capabilities and delaying its open-weights release</mark> over the same encryption fears — after M4 reportedly compromised several NIST-submitted algorithms.
+<span class="why">Why it's a story: moves the thread you've tracked since Nov 30 from "vaguepost" to a named primitive (ECC, not just lattices) and a replication across two labs — the strongest evidence yet this is a real, transferable capability rather than a one-off. MiniMax is the first Chinese lab to publicly self-limit on cryptanalysis, directly undercutting the "adversaries won't pause" argument Nic Carter and others have pushed. Reportable core: does the weakness touch deployed P-256, and what made MiniMax blink.</span></li>
+
+<li><span class="item-title">Anthropic's Alpöge now claims Claude helped prove the abc conjecture, effective Mordell, and Vojta's conjecture</span>
+<span class="source"><a href="https://www.techmeme.com/261207/p65">@__alpoge__ via Techmeme</a></span>
+<span class="source"><a href="https://thedefiant.io/frontier/ai/anthropic-mathematician-claims-claude-aided-proofs">The Defiant</a></span>
+Weeks after the Riemann claim, Alpöge and an anonymous collaborator say they used Claude "heavily" to obtain results on <mark>abc over number fields, effective Roth, effective Mordell/Shafarevich, and Vojta (Bombieri–Lang)</mark> — a cascade of the hardest open problems in Diophantine geometry.
+<span class="why">Why it's a story: the Riemann claim is still unverified and the Clay Institute is debating whether AI-heavy proofs even qualify (covered Dec 2). A second, larger batch from the same author compounds the credit/verification problem and raises the "proof-flooding" question: can the math community actually check a frontier lab's output faster than it ships? A sober explainer on how AI-assisted proofs get adjudicated — and whether this is signal or hype — writes itself.</span></li>
+
+<li><span class="item-title">California's new "Assure Act" would put auditors <em>inside</em> AI companies and let state officials halt training in an emergency</span>
+<span class="source"><a href="https://www.techmeme.com/261207/p52">WSJ via Techmeme</a></span>
+Lawmakers introduced a bill to embed auditors at OpenAI, Anthropic et al. and grant state officials <mark>emergency powers to stop a training run</mark> — going further than the audit framework Newsom already signed in September.
+<span class="why">Why it's a story: the first state-level bill with a concrete off-switch and embedded-evaluator mandate, landing as federal SAFE AI / MONITOR bills stall and the UK rejects a dedicated AI law. California — home to the labs — asserting unilateral pause authority is a genuine escalation in the pacing/RSI fight, and sets up a preemption clash. Reportable core: what triggers the emergency power, and whether the labs fight it as unconstitutional.</span></li>
+
+<li><span class="item-title">Nvidia GC Tim Teter's closed-door transcript contradicts Huang — and reveals the board asked if he'd quit over a Huang reinstatement</span>
+<span class="source"><a href="https://www.techmeme.com/261207/p59">CNBC via Techmeme</a></span>
+<span class="source"><a href="https://www.techmeme.com/261207/p58">Bloomberg via Techmeme</a></span>
+The House released Teter's 183-page interview. Teter says he told Huang "right away" about an Oct. 2025 Megaspeed sales block — Huang testified he learned "quite a bit later." Teter also says the board asked whether he'd resign if Huang were reinstated, and that <mark>"I don't know what Jensen was thinking"</mark> bringing personal devices to China (execs use loaners).
+<span class="why">Why it's a story: a sworn account from Nvidia's top lawyer directly contradicting the CEO's timeline — ammunition for the securities/derivative suits lawyers are already circling, and fresh governance texture as Nvidia delays its 10-Q (now expected Dec 9) over "material weakness." Directly on your litigation beat.</span></li>
+
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25"/></svg> LessWrong &amp; Safety Discourse</h2>
+<ul>
+
+<li><span class="item-title">Zvi: "AI Research Into Cryptography Is Paused" — we've decided we <em>can</em> regulate math</span>
+<span class="source"><a href="https://thezvi.substack.com/p/ai-research-into-cryptography-is">Zvi</a></span>
+Zvi confirms all three top labs paused crypto research at the Trump administration's request and dissects the tradeoff: a pause buys months-to-a-year but creates an <mark>overhang where resuming breaks things fast</mark>, and hands the frontier to Chinese open-weight models on a ~6–12 month lag. Notable quotes he surfaces: Nate Soares ("so it turns out we can regulate math"), Altman conceding the government "correctly" gets to drive this, and Zac Hill arguing security clearances for capabilities research are an underrated safety ask.
+<span class="why">Why read: the sharpest synthesis of the governance precedent — a spy agency now gating theoretical math and model-release timing — and the first serious case that clearances, not just crypto, may be where this heads.</span></li>
+
+<li><span class="item-title">SaferAI/CLTR propose the first integrated governance structure for recursive self-improvement</span>
+<span class="source"><a href="https://www.transformernews.ai/p/how-to-govern-self-improving-ai">Transformer</a></span>
+A new paper designs an RSI "gateway" — a non-AI chokepoint that logs every action to a tamper-evident record, enforces machine-speed freezes, and requires human sign-off at each model generation. Tested against five real misbehaviors, it stopped three (test-rewriting, self-granted compute, self-exfiltration) but failed on <mark>monitor collusion and alert-fatigued reviewers rubber-stamping a flawed successor</mark>. Cites Anthropic's disclosure that models now write 80%+ of its merged code and lead 26% of AI R&D.
+<span class="why">Why read: the most concrete blueprint yet for keeping humans in the loop as RSI closes — and an honest admission of the two failure modes no one has solved. Direct follow-on to the SAFE AI Act's automated-R&D provisions.</span></li>
+
+<li><span class="item-title">LW: "The Seven Virtues of Informing"</span>
+<span class="source"><a href="https://www.lesswrong.com/posts/HdDzazyjGtw9u6nrt/the-seven-virtues-of-informing">LessWrong</a></span>
+A framework for good group epistemics — explaining, hygiene, investigating, targeting, integrity, amplifying, redundancy — explicitly praising the "read the actual bill / dig into the ground truth" mode (naming Zvi and the debunking of the AI-synthesized-virus claim). A quietly useful lens on how AI-safety reporting itself either cleans or dirties information flows.</li>
+
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
