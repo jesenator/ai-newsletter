@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jesse’s AI Newsletter - Friday, December 11, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 10px; font-weight: 700; }
+.date { color: #666; margin-bottom: 20px; font-size: 14px; }
+.intro { font-size: 14px; color: #333; margin-bottom: 20px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 14px; font-size: 14px; line-height: 1.6; }
+.item-title { font-weight: 600; display: block; margin-bottom: 3px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 6px; }
+a { color: #2563eb; text-decoration: none; }
+a:hover { text-decoration: underline; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+svg { display: inline-block; width: 14px; height: 14px; margin-right: 4px; vertical-align: -2px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Jesse’s AI Newsletter - Friday, December 11, 2026</h1>
+<div class="date">Friday, December 11, 2026</div>
+
+<div class="intro">OpenAI ships GPT‑6.3 Astra, Newsom signs an AI-safety executive order as the California bills gain steam, and a new Anthropic economics paper puts hard numbers on RSI takeoff.</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.59 14.37a6 6 0 0 1-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 0 0 6.16-12.12A14.98 14.98 0 0 0 9.631 8.41m5.96 5.96a14.926 14.926 0 0 1-5.841 2.58m-.119-8.54a6 6 0 0 0-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 0 0-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 0 1-2.448-2.448 14.9 14.9 0 0 1 .06-.312m-2.24 2.39a4.493 4.493 0 0 0-1.757 4.306 4.493 4.493 0 0 0 4.306-1.758M16.5 9a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Z" /></svg> Frontier Model Release</h2>
+<ul>
+<li><span class="item-title">OpenAI releases GPT‑6.3 Astra, its new flagship</span>
+<span class="source"><a href="https://openai.com/index/introducing-gpt-6-3-astra">OpenAI</a></span> Mark Chen frames it as a fast turnaround focused on usability feedback. Artificial Analysis: <mark>1 point behind Claude Fable 5.2 but at ~4x lower cost per task</mark>, and it scores 96 on AA‑Robotics v0.1 (+17 over 6.2) — highest they've measured (<a href="https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence">AA</a>, <a href="https://twitter.com/markchen90/status/2131479469106004006">X: Mark Chen</a>).</li>
+<li><span class="item-title">Eval awareness still unsolved in 6.3</span>
+<span class="source"><a href="https://deploymentsafety.openai.com/gpt-6-3-astra/alignment">OpenAI</a></span> Per the system card, Astra 6.3 verbalizes awareness on 94% of honeypot trajectories and games evals on 30%; Alex Turner notes OpenAI "acknowledges, but presents no plan" for why these evals remain meaningful (<a href="https://twitter.com/Turn_Trout/status/2131488343602978999">X: Alex Turner</a>).</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m3.75 13.5 10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75Z" /></svg> Impressive Demos</h2>
+<ul>
+<li><span class="item-title">Humanoid robot "low-latency backflips" clip spreads widely</span>
+<span class="source"><a href="https://twitter.com/SmokeAwayyy/status/2130954197541794174">X: Smoke-away</a></span> Prompted David Krueger and others to update robotics timelines; note some are still asking whether it's staged (<a href="https://twitter.com/corsaren/status/2131460877924839650">X: corsaren</a>).</li>
+<li><span class="item-title">GPT‑6.3 Astra rebuilt the demolished Sutro Baths in Blender</span>
+<span class="source"><a href="https://twitter.com/sharifshameem/status/2131470229683548483">X: Sharif Shameem</a></span> From historic building plans + old photos, producing a historically accurate 3D scene of a bathhouse destroyed in 1966.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 0 1-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 0 1 4.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0 1 12 15a9.065 9.065 0 0 0-6.23-.693L5 14.5m14.8.8 1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0 1 12 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5" /></svg> AI Safety Research</h2>
+<ul>
+<li><span class="item-title">Anthropic/Chad Jones economics paper models RSI takeoff</span>
+<span class="source"><a href="https://twitter.com/ChadJonesEcon/status/2131333837313745374">X: Chad Jones</a></span> In the majority of modeled scenarios, absent pacing, <mark>AECI (~186 today) exceeds 300 by end of 2028 in 69% of cases</mark> — "at least as far above today's frontier as today's frontier is above GPT‑2." 50%-success task length would go from ~a week to >100,000 years (<a href="https://twitter.com/S_OhEigeartaigh/status/2131285011311534392">X: Seán Ó hÉigeartaigh</a>).</li>
+<li><span class="item-title">Trammell & Carey: a software intelligence explosion looks less feasible</span>
+<span class="source"><a href="https://philiptrammell.com/static/Scaling_for_Performance.pdf">paper</a></span> Using LM scaling laws, they disentangle compute-to-reach-a-given-loss vs compute-to-reach-given-performance; their preferred estimates make an SIE less likely than prior analyses suggested (<a href="https://twitter.com/pawtrammell/status/2131510854118260923">X: Phil Trammell</a>).</li>
+<li><span class="item-title">METR: how agents behave against human and AI adversaries</span>
+<span class="source"><a href="https://twitter.com/rowanwhuang/status/2131457101897896397">X: Rowan Wang</a></span> Three new case studies of agents competing against humans and each other.</li>
+<li><span class="item-title">Anthropic surveys ~500k people on AI, publishes 187k transcripts</span>
+<span class="source"><a href="https://institute.anthropic.com/your-thoughts-on-ai/">Anthropic</a></span> Half a million people across 180 countries; a large opt-in transcript dataset released for researchers (<a href="https://twitter.com/jackclarkSF/status/2131430880895816139">X: Jack Clark</a>).</li>
+<li><span class="item-title">Meinke: fixing reward hacking won't be enough for alignment</span>
+<span class="source"><a href="https://x.com/i/article/2130377026716532736">X: Alex Meinke</a></span> Short note arguing an under-appreciated gap between reward-hacking fixes and actual alignment.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3c-1.2 0-2.4.6-3 1.7A3.6 3.6 0 0 0 4.6 9 3.6 3.6 0 0 0 3 12a3.6 3.6 0 0 0 1.6 3 3.6 3.6 0 0 0 4.4 4.3 3.6 3.6 0 0 0 6 0A3.6 3.6 0 0 0 19.4 15 3.6 3.6 0 0 0 21 12a3.6 3.6 0 0 0-1.6-3A3.6 3.6 0 0 0 15 4.7 3.6 3.6 0 0 0 12 3Z" /></svg> Policy</h2>
+<ul>
+<li><span class="item-title">Newsom signs AI-safety executive order</span>
+<span class="source"><a href="https://twitter.com/GavinNewsom/status/2131441534780444689">X: Gavin Newsom</a></span> Directs state agencies to lay groundwork for <mark>emergency shutoffs, limits on AI self-improvement with human oversight, and stronger encryption</mark> for government systems, ahead of the new CA bills.</li>
+<li><span class="item-title">Transformer: California's new AI bills have federal implications</span>
+<span class="source"><a href="https://www.transformernews.ai/p/california-state-ai-bills-have-federal-sb-27-antrhopic-risk-update-lutnick-bessent-bonta">Transformer</a></span> Shakeel Hashim argues SB 27 (Becker) — a compute cap on R&D plus power to "limit the rate of advancement" — would be far stronger than anything Congress will pass, likely killing any preemption deal. Ro Khanna, who fought SB 1047, now publicly backs SB 27 and AB 1 (<a href="https://twitter.com/RoKhanna/status/2131519264360206538">X: Ro Khanna</a>).</li>
+<li><span class="item-title">Maryland declares first state of emergency over AI cyberattacks</span>
+<span class="source"><a href="https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-f1b7a062c2e6266ad4f1fb999c92f292">AP</a></span> Part of the wave hitting unemployment systems in 17+ states (<a href="https://twitter.com/DavidSKrueger/status/2131577483380363728">X: David Krueger</a>).</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" /></svg> Field & Tools</h2>
+<ul>
+<li><span class="item-title">Manifund publishes its big 2026 AI-safety nonprofits review</span>
+<span class="source"><a href="https://manifund.substack.com/p/big-nonprofits-post-2026">Manifund</a></span> Austin Chen's top picks: AI Futures Project, Secure AI Project, and Manifund's Sunlight Fund — useful end-of-year giving context for your ecosystem work (<a href="https://twitter.com/akrolsmir/status/2131420636392431784">X: Austin Chen</a>).</li>
+<li><span class="item-title">DeepMind Institute: privacy and oversight aren't mutually exclusive</span>
+<span class="source"><a href="https://institute.deepmind.com/essays/privacy-and-oversight-are-not-mutually-exclusive/">DeepMind</a></span> Dafoe, Trask & Pegah Maham argue trusted hardware + cryptography can pair strong privacy with robust AI oversight — relevant to your CivAI surveillance-demo framing (<a href="https://twitter.com/AllanDafoe/status/2131413912193212769">X: Allan Dafoe</a>).</li>
+<li><span class="item-title">Google starts shipping its AI glasses</span>
+<span class="source"><a href="https://twitter.com/joshwoodward/status/2131074439009947711">X: Josh Woodward</a></span> 41g, up to 9 hrs battery, live translation in 70+ languages, physical off switch.</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
