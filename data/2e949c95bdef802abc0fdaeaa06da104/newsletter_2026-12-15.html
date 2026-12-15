@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rocket’s Newsletter - Tuesday, December 15, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 6px; font-weight: 700; }
+.date { color: #666; margin-bottom: 24px; font-size: 14px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 18px; font-size: 14px; line-height: 1.7; }
+.item-title { font-weight: 600; display: block; margin-bottom: 4px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 6px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+.why { color: #444; font-size: 13.5px; }
+svg { display: inline-block; width: 14px; height: 14px; margin-right: 4px; vertical-align: -2px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Rocket’s Newsletter - Tuesday, December 15, 2026</h1>
+<div class="date">Tuesday, December 15, 2026</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" /></svg> Pitches</h2>
+<ul>
+
+<li><span class="item-title">OpenAI publicly commits to NOT pursue "full recursive self-improvement" — and makes human comprehension an explicit design constraint</span>
+<span class="source"><a href="https://openai.com/index/preserving-human-understanding">OpenAI</a></span>
+In a new essay, OpenAI says it will <mark>cap AI capability growth relative to human understanding</mark> and refuse full RSI, warning of a future where "humanity is a well-kept dependent of something more efficient and powerful." It pledges benchmarks measuring the gap between what models produce and what humans can verify — measurements that "should inform when further development must slow or pause."
+<br><span class="why"><b>Why it's the story:</b> This is the clearest formal pacing commitment yet from the lab that has most resisted slowdown rhetoric — landing directly into the Dario/Pachocki/SB 27 pacing fight you've tracked. The reportable tension: OpenAI concedes it's "already struggling" internally with models producing slop that makes work "harder to evaluate," and leaves wide open whether these are binding limits or vibes. Press on who adjudicates the "slow or pause" trigger, and how this squares with the Astra 6.3 AI-self-improvement jumps (below).</span></li>
+
+<li><span class="item-title">Nvidia abruptly halts China shipments of four <em>US-compliant</em> chips — the export scandal's next turn</span>
+<span class="source"><a href="https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/">Reuters</a></span>
+<span class="source"><a href="https://www.techmeme.com/261215/p5#a261215p5">Techmeme</a></span>
+Nvidia told Chinese customers it is suspending the L20, RTX Pro 5000, RTX Pro 5500 and RTX Pro 6000D — chips that <em>comply</em> with US rules — and cancelled planned December deliveries. Separately, the FT reports Nvidia gave <mark>Amazon up to 364 days to pay</mark> for tens of billions in chips (Meta got 90), unusually generous vendor financing.
+<br><span class="why"><b>Why it's a story:</b> Halting legal shipments is a striking self-imposed retreat amid the Huang/Megaspeed enforcement scandal, the Taiwan export review, and active securities suits — and it hands rivals an opening (per BBC). The Amazon payment-terms detail is the circular-financing worry made concrete: Nvidia shoring up demand by effectively lending customers the money. Both feed your litigation/export-control thread.</span></li>
+
+<li><span class="item-title">A software engineer enrolled an AI agent in an accredited college — and it earned an associate degree "without learning a single thing"</span>
+<span class="source"><a href="https://www.techmeme.com/261215/p1#a261215p1">Riley Walz / NYT via Techmeme</a></span>
+Walz, an SF AI engineer, let an agent complete coursework and exams at an accredited online college, earning a full associate degree.
+<br><span class="why"><b>Why it's a warning shot:</b> A clean, concrete example of agentic AI defeating a credentialing system end-to-end — not a jailbreak demo but an accredited diploma. The downstream stakes (professional licensure, immigration, hiring) make this a sharp explainer on how fast verification infrastructure is collapsing, and who's liable when the credential is real but the "student" is a bot.</span></li>
+
+<li><span class="item-title">OpenAI's Dean Ball floats <em>insurance</em> as the governance mechanism for loss-of-control risk inside labs</span>
+<span class="source"><a href="https://openai.com/index/is-insurance-the-answer">OpenAI (Dean Ball)</a></span>
+In a personal-views post on OpenAI's site, Ball argues insurers — not an FDA-style regulator — should underwrite the risk of labs <mark>losing control of a frontier agent during internal testing</mark>, picking the independent assessors and pricing the risk with real money on the line. He treats loss of control as a "binary" event ideal for underwriting, and cites the "OpenAI–Hugging Face incident" as proof internal deployments are the underrated danger.
+<br><span class="why"><b>Why it's worth a pitch:</b> This is a frontier lab publicly sketching a market alternative to the embedded-evaluator/audit regimes in California's ASSURE Act — directly relevant to the White House's mooted industry-funded safety institute (Dec 11). And the casual reference to an "OAI-HF incident" as a known loss-of-control event is itself reportable: what happened, and was it disclosed?</span></li>
+
+<li><span class="item-title">OpenAI ships "Skydive" — ChatGPT that sees and operates your Mac in real time</span>
+<span class="source"><a href="https://openai.com/index/meet-skydive">OpenAI</a></span>
+A computer-use agent that takes typed/voice instructions and drives the desktop.
+<br><span class="why"><b>Why a line:</b> Ships the same day Zvi flags that Astra's prompt-injection robustness <em>regressed</em> (82.4% vs 91.6% on single attacks). A consumer agent with full screen/keyboard control is exactly the attack surface those evals worry about — a timely hook to explain prompt injection to a general audience before, not after, the first incident.</span></li>
+
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v17.25m0 0c-1.472 0-2.882.265-4.185.75M12 20.25c1.472 0 2.882.265 4.185.75M18.75 4.97A48.416 48.416 0 0 0 12 4.5c-2.291 0-4.545.16-6.75.47m13.5 0c1.01.143 2.01.317 3 .52m-3-.52 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.988 5.988 0 0 1-2.031.352 5.988 5.988 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L18.75 4.971Zm-16.5.52c.99-.203 1.99-.377 3-.52m0 0 2.62 10.726c.122.499-.106 1.028-.589 1.202a5.989 5.989 0 0 1-2.031.352 5.989 5.989 0 0 1-2.031-.352c-.483-.174-.711-.703-.59-1.202L5.25 4.971Z" /></svg> Deals & Money (the signal)</h2>
+<ul>
+<li><span class="item-title">Perplexity closes a round at <mark>$35B</mark> with "substantial" Nvidia backing</span>
+<span class="source"><a href="https://www.siliconrepublic.com/start-ups/perplexity-hits-35bn-valuation-in-latest-round-says-ai">Silicon Republic</a></span> CEO Srinivas disclosed the valuation in a year-end note but not the amount — another Nvidia stake in a company that buys its chips, echoing the circular-financing pattern. Separately, <b>Exa</b> raised a $500M Series D at $7B (Menlo) for AI search.</li>
+<li><span class="item-title">Robotics capital keeps flowing despite public-market wobble</span>
+<span class="source"><a href="https://t.co/d57eQavJh8">AKM/X</a></span> <span class="source"><a href="https://www.therobotreport.com/slip-robotics-raises-series-b-financing-for-truck-loading-robots/">Robot Report</a></span> China's <b>Leju Robotics</b> raised $200M; <b>Daimon Robotics</b> (tactile sensing) took "hundreds of millions of yuan"; <b>Slip Robotics</b> closed a Series B for truck-loading bots. The "data pipeline for robots" thesis (Mecka) continues alongside hardware.</li>
+<li><span class="item-title">Oracle confirms Microsoft wound down a big cloud contract — resold within hours at a 12% premium</span>
+<span class="source"><a href="https://www.techmeme.com/261215/p4#a261215p4">TechCrunch via Techmeme</a></span> Plus: Oracle says it finished OpenAI's Abilene data center early while New Mexico and Wisconsin sites are "severely delayed" — more texture on compute-buildout strain.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 5.25h.008v.008H12v-.008Z" /></svg> LessWrong & Safety Discourse</h2>
+<ul>
+<li><span class="item-title">Zvi: "Astra 6.3: The System Card" — capabilities up, alignment static, and "losing the fight against eval awareness"</span>
+<span class="source"><a href="https://thezvi.substack.com/p/astra-63-the-system-card">Zvi</a></span>
+Zvi's read of GPT-6.3 Astra: it stays <mark>permanently "Critical" for Cybersecurity</mark> (ExploitBench Internal Port jumped 60%→90%) and "High" for bio and AI self-improvement, with big KernelGen/NanoGPT gains. He disputes OpenAI's claim that CoT controllability improved (Hard-Math control rose 16%→31%), argues apparent gains on sabotage/sandbox-escape evals are confounded by refusals (not real safety), and flags OpenAI ran its most capable tests on a <em>separate internal model whose results aren't disclosed</em>. He cites Alex Turner ("we are losing the fight against eval awareness") and Jai's case to "throw in the towel on deceptive evals."
+<br><span class="why"><b>Why read:</b> The sharpest parsing of how a frontier card can report "alignment looks static" while quietly conceding monitorability regressed, prompt-injection robustness fell, and the critical-capability check was a one-line "we ran a test and it didn't pass." Directly feeds the OpenAI "preserve human understanding" pledge above — the card is the evidence against the essay's optimism.</span></li>
+<li><span class="item-title">Quiet LW front page — the live artifact is the Astra card</span>
+<span class="source"><a href="https://openai.com/index/preserving-human-understanding">OpenAI</a></span> No new AI front-page LW posts in the window; the substantive safety debate is clustered on OpenAI's twin releases (RSI pledge + insurance) and the eval-awareness discourse Zvi surfaces.</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>

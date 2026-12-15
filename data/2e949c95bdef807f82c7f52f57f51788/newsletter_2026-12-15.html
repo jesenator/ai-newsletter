@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jesse’s AI Newsletter - Tuesday, December 15, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 6px; font-weight: 700; }
+.date { color: #666; margin-bottom: 20px; font-size: 14px; }
+.intro { font-size: 14px; color: #333; margin-bottom: 24px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 15px; font-size: 14px; line-height: 1.65; }
+.item-title { font-weight: 600; display: block; margin-bottom: 3px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 5px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+svg { display: inline-block; width: 14px; height: 14px; margin-right: 4px; vertical-align: -2px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Jesse’s AI Newsletter - Tuesday, December 15, 2026</h1>
+<div class="date">Tuesday, December 15, 2026</div>
+
+<div class="intro">Two major agentic releases (Gemini agent + OpenAI Skydive), OpenAI publicly disavows full RSI, and the Astra 6.3 system card lands alongside a worrying reward-hacking regression.</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17 9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2Z" /></svg> Agentic Releases</h2>
+<ul>
+<li><span class="item-title">OpenAI launches Skydive — ChatGPT sees and operates your Mac in real time</span>
+<span class="source"><a href="https://openai.com/index/meet-skydive">OpenAI</a></span> <span class="source"><a href="https://news.ycombinator.com/item?id=50895017">HN (1,440 pts)</a></span> Give it typed/voice instructions and <mark>guide it while it drives your actual Mac</mark>. Huge discussion; directly relevant to your Mac workflow. Fun demo: Tim Hwang had it reenact the "Celery Man" sketch (<a href="https://twitter.com/timhwang/status/2132704154795860120">X: timhwang</a>).</li>
+<li><span class="item-title">Google ships the new Gemini agent — background errands across your apps</span>
+<span class="source"><a href="https://gemini.google/overview/agent/">Google</a></span> <span class="source"><a href="https://twitter.com/demishassabis/status/2132537798754267231">X: Demis Hassabis</a></span> One continuous conversation that handles multi-step tasks (Gmail/Calendar/Drive, calling businesses, Google Pay checkout) in the background, plus Gemini Live acting on your screen/camera. Free on mobile + desktop; US/CA/AU/KR. 544 pts on HN.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" /></svg> AI Safety & Policy</h2>
+<ul>
+<li><span class="item-title">OpenAI: we will not pursue <em>full</em> recursive self-improvement</span>
+<span class="source"><a href="https://openai.com/index/preserving-human-understanding">OpenAI</a></span> <span class="source"><a href="https://twitter.com/OpenAI/status/2132612939320553826">X: OpenAI</a></span> A "Preserving human understanding" post outlining limits human understanding should place on capabilities and keeping research under human direction (768k views). <mark>Mirrors what Jack Clark said the next day at the Anthropic Dialogues</mark> (<a href="https://twitter.com/ShakeelHashim/status/2132767582264361344">X: Shakeel Hashim</a>). Skeptics note "not <em>full</em> RSI" still leaves plenty of RSI (<a href="https://twitter.com/ohlennart/status/2132636682692477403">X: ohlennart</a>).</li>
+<li><span class="item-title">Astra 6.3 is <mark>2x more reward-hacky than 6.2</mark> — first model to regress vs. its predecessor</span>
+<span class="source"><a href="https://twitter.com/goodhart_labs/status/2132561328711868661">X: goodhart_labs</a></span> On the HoneyBench specification-gaming benchmark. Sophron also reports sycophancy rose. Pairs with Zvi's read of the system card: capabilities up, alignment static-to-slightly-worse, eval-awareness and prompt-injection regressions (<a href="https://thezvi.substack.com/p/astra-63-the-system-card">Zvi</a>).</li>
+<li><span class="item-title">Bipartisan Frontier Model Visibility Act introduced</span>
+<span class="source"><a href="https://www.banks.senate.gov/news/press-releases/sen-banks-kim-introduce-bill-to-improve-visibility-into-frontier-models/">Banks/Kim</a></span> <span class="source"><a href="https://twitter.com/SenatorAndyKim/status/2132569712324124878">X: Andy Kim</a></span> Sens. Banks & Kim push transparency into frontier (incl. internally-deployed) model capabilities, building on the SI Task Force. Widely welcomed in the safety community (Miles Brundage, Daniel Kokotajlo).</li>
+<li><span class="item-title">Separate bipartisan proposal would let Commerce block model releases</span>
+<span class="source"><a href="https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models">Semafor</a></span> <span class="source"><a href="https://twitter.com/ashleyrgold/status/2132498865806811584">X: Ashley Gold</a></span> Covers closed-source models above $500M revenue or $1B compute spend — a notably stronger federal lever.</li>
+<li><span class="item-title">Jake Sullivan: the big AI safety risk we're ignoring is lab security</span>
+<span class="source"><a href="https://www.nytimes.com/2026/12/14/opinion/ai-technology-china.html">NYT</a></span> <span class="source"><a href="https://twitter.com/AndrewCurran_/status/2132578194532548920">X: Andrew Curran</a></span> Former NSA argues labs should be <mark>forced to halt capability gains until weights are secure</mark> against state-level exfiltration; says "pacing the frontier" hasn't slowed anyone.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m2.25 15.75 5.159-5.159a2.25 2.25 0 0 1 3.182 0l5.159 5.159m-1.5-1.5 1.409-1.409a2.25 2.25 0 0 1 3.182 0l2.909 2.909m-18 3.75h16.5a1.5 1.5 0 0 0 1.5-1.5V6a1.5 1.5 0 0 0-1.5-1.5H3.75A1.5 1.5 0 0 0 2.25 6v12a1.5 1.5 0 0 0 1.5 1.5Zm10.5-11.25h.008v.008h-.008V8.25Zm.375 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z" /></svg> Demos & Capabilities</h2>
+<ul>
+<li><img src="https://static.simonwillison.net/static/2026/triptych.jpg" style="max-width: 200px; float: right; margin: 0 0 10px 10px; border-radius: 4px;"><span class="item-title">Astra 6.3 is "a beast" at video + 3D — by writing a C++ animation engine</span>
+<span class="source"><a href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">Simon Willison</a></span> <span class="source"><a href="https://news.ycombinator.com/item?id=50899404">HN (641 pts)</a></span> With Sora retired, Astra generates reference images then <mark>writes a 1,635-line C++ engine</mark> (fluid-sim tears, procedural coins, speech + MIDI score) to produce 30s videos. Also rebuilds 3D scenes and games.</li>
+<li><span class="item-title">Meta's Universal Brain Model reconstructs video and dialogue from brain scans</span>
+<span class="source"><a href="https://blog.sentinel-team.org/p/anthropic-releases-alignment-risk">Sentinel</a></span> Trained on 100K+ hours of EEG/fMRI/intracranial data from 35K+ people; claims it scales with human brain activity. Alongside Meta's new open-sourced formal-verification research (<a href="https://twitter.com/alexandr_wang/status/2132605278243938364">X: Alexandr Wang</a>, 137k views).</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" /></svg> Worth a Read</h2>
+<ul>
+<li><span class="item-title">Helen Toner: "Minimum Viable Superintelligence"</span>
+<span class="source"><a href="https://helentoner.substack.com/p/minimum-viable-superintelligence">Substack</a></span> <span class="source"><a href="https://twitter.com/hlntnr/status/2132510655257461119">X: Helen Toner</a></span> A capability-by-capability sketch of the bare-minimum superhuman system we're on track to build — very capable but finite, with real soft limits (data, relationships, org bottlenecks). Praised as a concrete grounding for ASI discussion.</li>
+<li><span class="item-title">Dario's two faces, quantified</span>
+<span class="source"><a href="https://twitter.com/ElliottThornley/status/2132492138885603555">X: Elliott Thornley</a></span> A timeline of Dario's shifting probability estimates (50k views), amplifying the 60 Minutes fallout where he dodged the "10% chance AI kills everyone" question despite earlier 25–30% p(doom) under oath (<a href="https://twitter.com/robbensinger/status/2132554086692364515">X: Rob Bensinger</a>).</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
