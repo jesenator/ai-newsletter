@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rocket’s Newsletter - Tuesday, December 15, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 6px; font-weight: 700; }
+.date { color: #666; margin-bottom: 24px; font-size: 14px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 30px 0 16px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 18px; font-size: 14px; line-height: 1.7; }
+.item-title { font-weight: 600; display: block; margin-bottom: 4px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 6px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+.why { font-size: 13px; color: #444; display: block; margin-top: 3px; }
+svg { display: inline-block; width: 15px; height: 15px; margin-right: 4px; vertical-align: -2px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Rocket’s Newsletter - Tuesday, December 15, 2026</h1>
+<div class="date">Tuesday, December 15, 2026</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" /></svg> Pitches</h2>
+<ul>
+
+<li><img src="https://images.ctfassets.net/kftzwdyauwt9/aardvark-social/aardvark.png" onerror="this.style.display='none'" style="max-width: 200px; float: right; margin: 0 0 10px 10px; border-radius: 4px;">
+<span class="item-title">OpenAI says GPT-6 Cyber got remote code execution in <em>every</em> trial of a live NGINX exploit — a hand-coded exploit failed every time</span>
+<span class="source"><a href="https://openai.com/index/dynamic-weird-machine-programming">OpenAI</a></span>
+OpenAI details <mark>"dynamic weird machine programming"</mark>: instead of shipping a fixed exploit, GPT-6 Cyber reasons about a live target <em>while the exploit runs</em>, inspecting heap state and picking a new path on the fly. On a Rocky Linux server under heavy load, a hardcoded exploit for a Codex-discovered HTTP/2 bug "stopped in every run"; the agentic version "reached code execution in every run" without knowing the OS in advance. OpenAI's line: "No 'final version' of the exploit ever needs to exist."
+<span class="why"><strong>Why it's the story:</strong> This is a frontier lab publishing concrete evidence that reasoning models collapse the hardest part of real-world exploitation — reliability across messy, live environments. It reframes "AI can find bugs" (known) into "AI can reliably weaponize them at runtime," exactly the capability the Astra 6.3 "Critical" cyber rating gestured at. Pair with the multi-state unemployment-system attacks you've tracked; this is the mechanism explainer. Press on disclosure norms and whether Ikotas/Codex findings are being fed back to defenders faster than attackers.</span></li>
+
+<li><span class="item-title">NY AG Letitia James subpoenaed Nvidia over what its board knew about Huang's affair and Megaspeed dealings</span>
+<span class="source"><a href="https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e">WSJ</a></span>
+James subpoenaed Nvidia last month, probing what directors and executives knew about Huang's relationship with Alice Huang, a former Megaspeed executive, and the company's dealings with the firm.
+<span class="why"><strong>Why it matters:</strong> A new, named law-enforcement front on top of the grand-jury subpoena, five shareholder suits, and Taiwan export review already itemized in Nvidia's delayed 10-Q (covered Dec 9). A state AG with Martin Act subpoena power turns the "what did the board know" question into live discovery — the governance/litigation escalation lawyers predicted. Directly feeds your Nvidia export-scandal thread.</span></li>
+
+<li><span class="item-title">Oracle will refund customers ~$13.3B in prepayments after Commerce restricted China's overseas chip access</span>
+<span class="source"><a href="https://www.ft.com/">Financial Times via Techmeme</a></span>
+Filings show Oracle returning "certain pre-payments" after deals collapsed under the US export crackdown — landing the same day Chinese state media said Trump told Xi the US is "willing to export more chips to China."
+<span class="why"><strong>Why worth a pitch:</strong> A $13.3B unwind is the first hard-dollar evidence that export-control whiplash is now reversing booked cloud revenue, not just future sales. The circular/pre-payment financing model you've flagged (Nvidia's 364-day Amazon terms, Perplexity's Nvidia stake) cuts both ways when policy shifts overnight — and the Trump-Xi "cooperate on chips" signal could whipsaw it again. A sharp piece on how fragile the compute-demand ledger is to a single G20 dinner.</span></li>
+
+<li><span class="item-title">Jack Clark: Anthropic now believes "the singularity" started this summer — and is restructuring work around it</span>
+<span class="source"><a href="https://www.bbc.co.uk/news/articles/cq1436k00yvlo">BBC</a></span>
+Anthropic's co-founder says he's "spending all of my time... preparing for the singularity, which we basically think started this summer," citing AI math breakthroughs now "running far ahead of humans' ability to understand." Experts push back hard — Queen Mary's Gina Neff calls it "science fiction"; Microsoft earlier called Anthropic's approach "misguided."
+<span class="why"><strong>Why it's a story:</strong> A lab co-founder formally dating the singularity to a specific season is a quotable escalation of the Amodei/Clark pacing narrative — and it lands the same day Anthropic's own economics study (below) admits AI has <em>not</em> visibly moved jobs or pay. The gap between the rhetoric and the measurable impact is the piece. Useful counterweight to the "marketing hype" critique, which you can report rather than adjudicate.</span></li>
+
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18 9 11.25l4.306 4.306a11.95 11.95 0 0 1 5.814-5.518l2.74-1.22m0 0-5.94-2.281m5.94 2.28-2.28 5.941" /></svg> Deals & Money (the signal)</h2>
+<ul>
+
+<li><span class="item-title">Goodfire raises $200M at $2.1B to "reverse-engineer an entire LLM" — the interpretability-as-a-business bet</span>
+<span class="source"><a href="https://www.semafor.com/article/12/15/2026/goodfire-raises-200-million-in-bid-to-finally-understand-ai">Semafor</a></span>
+NEA-led round (Lightspeed, Salesforce, Menlo). Goodfire will spend $10M+ to fully reverse-engineer an open-weight Qwen model — its "Human Genome Project for AI." Mechanistic interpretability is now a $2B+ venture category, not just lab research. Pairs with <strong>Irregular</strong>'s $200M at <mark>$1.5B</mark> (<a href="https://www.bloomberg.com/news/articles/2026-12-15/irregular-triples-valuation-to-1-5-billion-in-fundraising">Bloomberg</a>), tripling its valuation amid alarm over AI-powered cyberattacks.</li>
+
+<li><span class="item-title">Boston Dynamics' new CEO Rohit Prasad on commercializing Atlas against US and Chinese rivals</span>
+<span class="source"><a href="https://www.bloomberg.com/">Bloomberg via Techmeme</a></span>
+The ex-Amazon/Alexa exec frames the "next big challenge" as bringing humanoid factory workers mainstream — as robotics capital keeps flowing (Westmag $80M Series A for US actuators/drone motors; Aktoria $6M seed for real-world robot training data).</li>
+
+<li><span class="item-title">Fireworks AI in talks at ~$32B, nearly 2x its July mark</span>
+<span class="source"><a href="https://www.theinformation.com/briefings/exclusive-fireworks-nears-32-billion-valuation-round-led-atreides-valor">The Information</a></span>
+Round led by Atreides and Valor for the open-model inference/training startup (up from $17.5B). Also: Exa's $500M at $7B for agent search; Manifest's $60M seed (a16z/Laude) for agent-performance measurement.</li>
+
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" /></svg> LessWrong & Safety Discourse</h2>
+<ul>
+
+<li><span class="item-title">Transformer: "'Unverifiable' tasks won't stop AI progress" — a sharp rebuttal to the leading AGI-skeptic argument</span>
+<span class="source"><a href="https://www.transformernews.ai/p/unverifiable-tasks-wont-stop-ai-progress-superintelligence-agi-rsi">Transformer</a></span>
+Benjamin Todd argues the "AI only improves at verifiable tasks" thesis is wrong: conceptual philosophy (Redwood's LMCA), legal judgment (Harvey), research taste, and social deception (Dwarkesh's Blood on the Clocktower bench) are all improving at <mark>2–10 month doubling times</mark>. Key mechanism: RL generalizes from verifiable to fuzzy skills, and AI R&D is itself verifiable — so data-efficiency gains could unlock "unverifiable" tasks in 6–18 months. A strong explainer on why the "soft-skills bottleneck" comfort may be false.</li>
+
+<li><span class="item-title">Anthropic's own economics report undercuts the "singularity" framing: no visible jobs or pay effect yet</span>
+<span class="source"><a href="https://www.anthropic.com/">Anthropic via Techmeme</a></span>
+The study estimates AI added 0.3–1 pt to annual US labor-productivity growth since 2025 but has "not visibly affected unemployment or pay." Reportable juxtaposition against Clark's same-day singularity claim — the lab is publishing both the hype and the data that complicates it.</li>
+
+<li><span class="item-title">OpenAI's "The Judgement Bubble" — why human judgment survives even superintelligence</span>
+<span class="source"><a href="https://openai.com/index/the-judgement-bubble">OpenAI</a></span>
+Asirvatham and Mokski argue the cost of <em>taking</em> advice (not generating it) preserves a role for human judgment — a conceptual companion to OpenAI's Dec 14 "preserve human understanding" pledge. Worth mining as the intellectual scaffolding OpenAI is building around its pacing commitments.</li>
+
+<li><span class="item-title">Zvi: "Almost Everybody Likes Astra 6.3"</span>
+<span class="source"><a href="https://thezvi.substack.com/p/almost-everybody-likes-astra-63">Zvi</a></span>
+Follow-on to the system-card teardown (covered Dec 15): the public verdict on GPT-6.3 is overwhelmingly positive on capability and "warmth," with Zvi flagging <em>some</em> sycophancy regression and user-reported misalignment — a reminder that the card's "alignment looks static" read poorly predicts real-world behavior.</li>
+
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
