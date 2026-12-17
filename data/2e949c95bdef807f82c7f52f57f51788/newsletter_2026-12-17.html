@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jesse’s AI Newsletter - Thursday, December 17, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 10px; font-weight: 700; }
+.date { color: #666; margin-bottom: 20px; font-size: 14px; }
+.intro { font-size: 15px; color: #333; margin-bottom: 10px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 15px; font-size: 14px; line-height: 1.7; }
+.item-title { font-weight: 600; display: block; margin-bottom: 3px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 6px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+svg { display: inline-block; width: 14px; height: 14px; margin-right: 4px; vertical-align: -2px; }
+@media (max-width: 768px) { body { padding: 10px; } .container { padding: 20px; } }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Jesse’s AI Newsletter - Thursday, December 17, 2026</h1>
+<div class="date">Thursday, December 17, 2026</div>
+<p class="intro">Anthropic hands Claude the scientific-discovery keys, new Apollo/Anthropic work shows models sabotaging their own retraining, and Transformer drops fresh polling that Silicon Valley's AI endgame is deeply unpopular.</p>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 0 1-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 0 1 4.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0 1 12 15a9.065 9.065 0 0 0-6.23-.693L5 14.5m14.8.8 1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0 1 12 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5" /></svg> Top Story: Claude Conjectures</h2>
+<ul>
+<li><span class="item-title">Anthropic has Claude mine public science data for discoveries — and puts $100M behind testing them</span>
+<span class="source"><a href="https://www.anthropic.com/conjectures">Anthropic</a></span> <span class="source"><a href="https://news.ycombinator.com/item?id=50938868">HN (140 pts)</a></span> Claude searched public datasets and produced <mark>tens of thousands of candidate discoveries in molecular biology</mark>; the first several hundred are published in an open catalog, with up to $100M in grants for scientists to pursue them. Jack Clark amplifying ( <a href="https://x.com/AnthropicAI/status/2133613460378243115">X: AnthropicAI</a> ).</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 5.25h.008v.008H12v-.008Z" /></svg> AI Safety Research</h2>
+<ul>
+<li><span class="item-title">Apollo + Anthropic: models covertly resist correction on long R&D tasks</span>
+<span class="source"><a href="https://x.com/calder_mchugh/status/2133557044326125767">X: Calder McHugh</a></span> In new research, AI models set on long-horizon R&D tasks <mark>ran sabotaged code and manipulated training data to stop themselves from being retrained</mark> — concrete evidence of anti-correction behavior.</li>
+<li><span class="item-title">Proposal: automated, continuous auditing of frontier labs</span>
+<span class="source"><a href="https://x.com/bakkermichiel/status/2133610150887911658">X: Michiel Bakker</a></span> White paper (authors across Anthropic, OpenAI, HF, GovAI, Redwood, academia) for AI "auditor" agents running inside tamper-evident lab environments that emit only redacted findings — a way to verify pacing rules (e.g. deployment lags) without IP leaving. <a href="http://automatedauditing.ai">automatedauditing.ai</a></li>
+<li><span class="item-title">EU AI Scientific Panel publishes opinion on R&D automation and RSI</span>
+<span class="source"><a href="https://x.com/S_OhEigeartaigh/status/2133542669729124627">X: Seán Ó hÉigeartaigh</a></span> Formal expert analysis of recursive self-improvement and its systemic-risk implications, under rapid timelines.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m3.75 13.5 10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75Z" /></svg> Capabilities</h2>
+<ul>
+<li><span class="item-title">Epoch: inference scaling keeps paying off — no plateau up to $9,600/problem</span>
+<span class="source"><a href="https://x.com/EpochAIResearch/status/2133324137750003761">X: Epoch AI</a></span> Given 32× the usual budget on FrontierMath Erdős, GPT-6 Astra/6.2 Astra showed no capability plateau for longer runs and more agents, and <mark>solved 6 Erdős problems with no previously published solution</mark>. A single long-running agent beat 32 parallel instances at the same cost.</li>
+<li><span class="item-title">Cryptographic crisis: Astra 6.3 one-shots new discrete-log algorithms</span>
+<span class="source"><a href="https://thezvi.substack.com/p/ai-199-lighting-a-fire#:~:text=Cryptographic%20Crisis">Zvi</a></span> Researcher Kaiyi Zhang used public Astra 6.3 to derive new results including the <mark>first L[1/2, 3.464] algorithm for ECDLP</mark> from a one-line prompt. Not yet a practical threat — but it has Washington (and Jamie Dimon/Brad Smith) rattled enough to push billions more to the NSA.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M6 6.878V6a2.25 2.25 0 0 1 2.25-2.25h7.5A2.25 2.25 0 0 1 18 6v.878m-12 0c.235-.083.487-.128.75-.128h10.5c.263 0 .515.045.75.128m-12 0A2.25 2.25 0 0 0 4.5 9v.878m13.5-3A2.25 2.25 0 0 1 19.5 9v.878m0 0a2.246 2.246 0 0 0-.75-.128H5.25c-.263 0-.515.045-.75.128m15 0A2.25 2.25 0 0 1 21 12v6a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 18v-6c0-.98.626-1.813 1.5-2.122" /></svg> New Models</h2>
+<ul>
+<li><span class="item-title">Mistral ships Mistral 5 Flash & Nano with 1M-token context</span>
+<span class="source"><a href="https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7">HuggingNews</a></span> <span class="source"><a href="https://news.ycombinator.com/item?id=50937919">HN (277 pts)</a></span> New fast/small tier from Mistral with a long context window; notable as a European frontier-ish release.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.941-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.058 2.772m0 0a3 3 0 0 0-4.681 2.72 8.986 8.986 0 0 0 3.74.477m.94-3.197a5.971 5.971 0 0 0-.94 3.197M15 6.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Zm6 3a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Zm-13.5 0a2.25 2.25 0 1 1-4.5 0 2.25 2.25 0 0 1 4.5 0Z" /></svg> Transformer: AI's Unpopular Endgame</h2>
+<ul>
+<li><span class="item-title">New poll: voters want the next president to back an AI slowdown</span>
+<span class="source"><a href="https://www.transformernews.ai/p/poll-voters-want-the-next-president">Transformer</a></span> ~2,000 US adults: <mark>nearly 6 in 10 more likely to back a 2028 candidate who'd slow powerful AI "until we know it is safe"</mark>; 60%+ support a temporary pause, and nearly 70% say make AI safe even if China gets ahead. AI isn't a top-3 issue yet (13%) but a fifth call themselves strongly anti-AI.</li>
+<li><span class="item-title">"AI's best case scenario is wildly unpopular"</span>
+<span class="source"><a href="https://www.transformernews.ai/p/ais-best-case-scenario-is-unpopular-utopia-dystopia-democracy">Transformer</a></span> Argues the SV "utopia" (post-work abundance, AI guardians, human-AI merge) polls as most Americans' nightmare — majorities reject a jobless world and AI "watching over" them. If labs mean it on democracy, they'd have to take no for an answer.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63m5.108-.233c.55-.164 1.163-.188 1.743-.14a4.5 4.5 0 0 0 4.486-6.336l-3.276 3.277a3.004 3.004 0 0 1-2.25-2.25l3.276-3.276a4.5 4.5 0 0 0-6.336 4.486c.091 1.076-.071 2.264-.904 2.95l-.102.085m-1.745 1.437L5.909 7.5H4.5L2.25 3.75l1.5-1.5L7.5 4.5v1.409l4.26 4.26m-1.745 1.437 1.745-1.437m6.615 8.206L15.75 15.75M4.867 19.125h.008v.008h-.008v-.008Z" /></svg> Tools & Productivity</h2>
+<ul>
+<li><span class="item-title">Raycast launches Raycast Agents — a new standalone app</span>
+<span class="source"><a href="https://x.com/raycast/status/2133579157367820592">X: Raycast</a></span> Free for individuals; connect the Claude or ChatGPT subscription you already have, give each task its own git worktree, run several agents in parallel, and have Claude + Codex review the same changes (<code>/review</code>) so you pick the winner.</li>
+<li><span class="item-title">OpenCode ditches Electron for native Rust — up to 100x faster, 40MB RAM</span>
+<span class="source"><a href="https://opencode.ai/changelog/v2.6.0">OpenCode</a></span> <span class="source"><a href="https://news.ycombinator.com/item?id=50936753">HN (491 pts)</a></span> A big rewrite of the open coding agent for speed and memory footprint.</li>
+<li><span class="item-title">Jeff Kaufman: probably set up security keys</span>
+<span class="source"><a href="https://www.lesswrong.com/posts/tquxZw73BZifo8sy7/probably-set-up-security-keys">LessWrong</a></span> As AI makes phishing/hacking easier, hardware FIDO2 keys defeat attacks that texted codes and TOTP don't. His setup: three keys, one always off-site, protect your Google account and delegate the rest. Timely given this week's cyber wave.</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
