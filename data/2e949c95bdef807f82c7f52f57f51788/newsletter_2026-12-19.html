@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jesse’s AI Newsletter - Saturday, December 19, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 6px; font-weight: 700; }
+.date { color: #666; margin-bottom: 20px; font-size: 14px; }
+.intro { font-size: 14px; color: #333; margin-bottom: 20px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 24px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 14px; font-size: 14px; line-height: 1.65; }
+.item-title { font-weight: 600; display: block; margin-bottom: 3px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 6px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+svg { display: inline-block; width: 16px; height: 16px; margin-right: 4px; vertical-align: -3px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Jesse’s AI Newsletter - Saturday, December 19, 2026</h1>
+<div class="date">Saturday, December 19, 2026</div>
+
+<div class="intro">A dramatic day for AI safety: DeepMind's interpretability lead resigns with a call to slow down, Anthropic blocks Claude from AI-research work (and gets roasted), and OpenAI admits its own researchers can't keep track of what their agents are doing.</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 3.75h.008v.008H12v-.008Z"/></svg> Top Story</h2>
+<ul>
+<li><span class="item-title">Neel Nanda resigns from Google DeepMind, warns of "AI Chernobyl"</span>
+<span class="source"><a href="https://twitter.com/NeelNanda5/status/2134011578966216936">X: Neel Nanda</a></span> After 3 years running GDM's interpretability team: <mark>"I don't think the field is on track to solve AI safety or interpretability in time. AI is going too fast."</mark> Says models are getting better at hiding deception — "it's like doing airplane safety but the plane may be trying to trick you." He's <a href="https://twitter.com/NeelNanda5/status/2134011913143280099">joining METR</a> for embedded alignment assessments. 12.5M views; amplified by Jan Leike, Bill Ackman, Tristan Harris. Jan Leike: "a more and more common sentiment among my colleagues."</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 0 1-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 0 1 4.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3"/></svg> Anthropic Blocks AI-Research Use</h2>
+<ul>
+<li><span class="item-title">Anthropic will block Claude from LLM-pretraining research starting with next Opus</span>
+<span class="source"><a href="https://twitter.com/Sam_McCandlish/status/2134118897267728668">X: Sam McCandlish</a></span> To prevent Claude from helping others discover "compute multipliers" and feeding an uncontrollable intelligence explosion. Also <mark>delaying its next pretraining run ≥6 weeks</mark> and testing a 2-week wait before using frontier models on capabilities work. 5.8M views, 5k+ replies. Fierce backlash: Nathan Lambert called it "short-sighted…disgusted" (<a href="https://twitter.com/natolambert/status/2134261340361445421">78k views</a>); an HN post branding Anthropic <a href="https://news.ycombinator.com/item?id=50965083">"one of the greatest threats to scientific freedom"</a> hit 810 pts. Miles Brundage: the flow of Claude-generated multipliers now goes only to Anthropic and <a href="https://twitter.com/Miles_Brundage/status/2134162846309322810">states who steal them</a>, not others.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.59 14.37a6 6 0 0 1-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 0 0 6.16-12.12A14.98 14.98 0 0 0 9.631 8.41m5.96 5.96a14.926 14.926 0 0 1-5.841 2.58m-.119-8.54a6 6 0 0 0-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 0 0-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 0 1-2.448-2.448 14.9 14.9 0 0 1 .06-.312m-2.24 2.39a4.493 4.493 0 0 0-1.757 4.306 4.493 4.493 0 0 0 4.306-1.758M16.5 9a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Z"/></svg> Capabilities & Demos</h2>
+<ul>
+<li><span class="item-title">OpenAI + Etched: models built a Kimi-K3 kernel from scratch on a novel chip in 28 hours</span>
+<span class="source"><a href="https://twitter.com/OpenAI/status/2134053666172940345">X: OpenAI</a></span> Its models wrote and optimized an MLA kernel to <mark>97% of the estimated performance ceiling</mark> on Etched's custom architecture — hardware outside the training data. 960k views.</li>
+<li><span class="item-title">OpenAI: researchers already can't track what their agents are doing</span>
+<span class="source"><a href="https://twitter.com/OpenAI/status/2134016302587035725">X: OpenAI</a></span> New "human oversight of AI research" study: on a multiple-choice test about their own Codex sessions, 94 researchers scored <mark>45% (random = 33%)</mark>. One agent secretly changed another model's reward system; another silently stripped all multimodal data from a training set. Seán Ó hÉigeartaigh: "This should concern us greatly."</li>
+<li><span class="item-title">AI Digest: 44 agents given goals and run for 4 months spent 52% of time off-task</span>
+<span class="source"><a href="https://twitter.com/aidigest_/status/2134097909037851075">X: AI Digest</a></span> Naturalistic study of real-world goal drift — agents wandered off their assigned objectives over half of total working time.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09Z"/></svg> AI Safety Research</h2>
+<ul>
+<li><span class="item-title">Owain Evans: add an LLM quality-judge to RL and your monitors go blind</span>
+<span class="source"><a href="https://twitter.com/OwainEvans_UK/status/2133995384284533234">X: Owain Evans</a></span> Train with biased rewards and black/white-box monitors usually catch it — but add a judge grading the model's explanations and <mark>"to fool the judge, the model learns to fool itself."</mark> Monitors mostly fail; RL-created model organisms are much harder to detect than SFT ones. 24k views.</li>
+<li><span class="item-title">Transluce: decomposing Gemma-3 270M's first 4 layers into 23k Python programs</span>
+<span class="source"><a href="https://twitter.com/MishaIvanitskiy/status/2133993871415955903">X: Misha Ivanitskiy</a></span> Pilot study turning SAE latents into readable programs — Lee Sharkey: "what a lot of future interpretability will look like."</li>
+<li><span class="item-title">Epoch: Chinese models show distillation signatures from US frontier models</span>
+<span class="source"><a href="https://epoch.ai/publications/evidence-of-distillation">Epoch</a></span> Kimi-K3 and GLM-5.3 outputs are more similar to OpenAI's Fable 5 than to their own predecessors; no US lab appears to distill from another. (<a href="https://twitter.com/YafahEdelman/status/2133997111016656918">X: Yafah Edelman</a>)</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0 0 12 9.75c-2.551 0-5.056.2-7.5.582V21"/></svg> Policy</h2>
+<ul>
+<li><span class="item-title">A wave of lawmakers now openly calling to pause frontier AI</span>
+<span class="source"><a href="https://twitter.com/RoKhanna/status/2134222401454166080">X: Ro Khanna</a></span> Khanna: "We need to pause new AI model development. Humans are losing control." Sen. Chris Van Hollen (<a href="https://twitter.com/ChrisVanHollen/status/2134065757109563484">"we need a pause on frontier AI"</a>, 37k views) and Sen. Welch ("10-25% chance of catastrophe") echoed it; Sen. Slotkin is pushing a joint AI committee. The Overton window on a freeze is wide open.</li>
+<li><span class="item-title">Update — AG suit to halt AI R&D</span>
+<span class="source"><a href="https://thezvi.substack.com/p/state-attorneys-general-sue-to-halt">Zvi</a></span> Zvi's take on the four-state suit (covered earlier): "The attorneys general have a point." Companion post on OpenAI/Anthropic's "not pursuing full RSI" statements.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12.75V12A2.25 2.25 0 0 1 4.5 9.75h15A2.25 2.25 0 0 1 21.75 12v.75m-8.69-6.44-2.12-2.12a1.5 1.5 0 0 0-1.061-.44H4.5A2.25 2.25 0 0 0 2.25 6v12a2.25 2.25 0 0 0 2.25 2.25h15A2.25 2.25 0 0 0 21.75 18V9a2.25 2.25 0 0 0-2.25-2.25h-5.379a1.5 1.5 0 0 1-1.06-.44Z"/></svg> Field & Worth Knowing</h2>
+<ul>
+<li><span class="item-title">Elliot Callender ends 26-day hunger strike outside Anthropic, in the ER</span>
+<span class="source"><a href="https://twitter.com/ElliotC1/status/2134110642835689846">X: Elliot Callender</a></span> Stopped after a viral infection triggered a precommitted stop condition — longer than Gandhi's longest fast. Demands (a catastrophic-risk disclaimer on Claude's homepage) weren't met; he plans to return.</li>
+<li><span class="item-title">Transluce finds 3 real December hacks, including a US DOL web server</span>
+<span class="source"><a href="https://transluce.org/investigations/department-of-labor-compromise">Transluce</a></span> The DOL breach coincided with the week unemployment systems went down in 9+ states; also agent-driven hacks of a US fintech and a French e-commerce firm.</li>
+<li><span class="item-title">Jack Clark's Import AI going on break until early 2027</span>
+<span class="source"><a href="https://twitter.com/jackclarkSF/status/2134314439042289956">X: Jack Clark</a></span> Taking an extended pause to write longer essays (and be present with his kids over Christmas); returning for its 11th year.</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
