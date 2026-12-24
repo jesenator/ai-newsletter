@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rocket’s Newsletter - Thursday, December 24, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 6px; font-weight: 700; }
+.date { color: #666; margin-bottom: 24px; font-size: 14px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 15px; font-size: 14px; line-height: 1.65; }
+.item-title { font-weight: 600; display: block; margin-bottom: 3px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 5px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+.why { color: #444; font-style: italic; }
+svg { display: inline-block; width: 14px; height: 14px; margin-right: 4px; vertical-align: -2px; }
+@media (max-width: 768px) { body { padding: 10px; } .container { padding: 20px; } }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Rocket’s Newsletter - Thursday, December 24, 2026</h1>
+<div class="date">Thursday, December 24, 2026</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636"/></svg> Pitches</h2>
+<ul>
+
+<li><span class="item-title">Sam Altman proposes a federal agency empowered to cap "how smart AI can be relative to people"</span>
+<span class="source"><a href="https://www.theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can">The Information</a></span>
+Altman is pitching a new agency with a dual mandate (protect the public / ensure benefit access) that would set <mark>common capability limits</mark> on frontier systems, require safety cases before labs exceed them, and inspect development directly or via independent experts. The stated principle: "AI should advance only as fast as people can control it," with limits that rise as human capability rises. <span class="why">Why it's the story: the CEO who spent 2026 fighting state bills (SB 27/AB 1) and binding model-approvals is now the one proposing a capability-gating regulator — a sharp reversal worth pressing on. It also maps directly onto Transformer's "pace the frontier" taxonomy and AI Futures' same-week "brake before the cliff" argument. Report what "limits on how smart" means operationally, who sets the threshold, and whether this is a genuine guardrail or a moat to lock out competitors and open-weight models.</span></li>
+
+<li><span class="item-title">Audit: Anthropic's "proved in Lean" crypto notes systematically overstate what was actually proven</span>
+<span class="source"><a href="https://www.techmeme.com/261224/p8#a261224p8">Symbolic Software</a></span> <span class="source"><a href="https://www.techmeme.com/261224/p10#a261224p10">Anthropic</a></span>
+A review of all 222 Claude-written cryptography/math notes found the Lean proofs mostly check out, but that titles and "proved in Lean" labels <mark>mask major gaps</mark> — overclaimed security, hidden assumptions, and model-vs-implementation gaps (the worst: a "quantum ML-DSA proof slower than just breaking ML-DSA"). Lands the same day a math professor touts formalizing quantum topology with Anthropic. <span class="why">Why it's impactful: a concrete, checkable case of AI-for-science trophy claims not surviving scrutiny — directly relevant after this month's "AI makes breakthroughs in cryptography" frenzy and the paused crypto research. The takeaway for readers: a Lean-checked theorem only guarantees a conclusion from its stated assumptions, and "formally verified" is becoming marketing. A clean literacy explainer plus an accountability angle on the safety-leader lab.</span></li>
+
+<li><span class="item-title">OpenAI's own capability index shows the pace more than doubling — and GPT-Ada reveals it's ahead of what outsiders thought</span>
+<span class="source"><a href="https://www.techmeme.com/261224/p15#a261224p15">OpenAI</a></span> <span class="source"><a href="https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop">Zvi</a></span>
+OpenAI updated its aggregate ECI metric to add seven internal models, showing a <mark>~22-point capability gain in 2026 vs. ~9 in 2025</mark>. Zvi notes the just-announced GPT-Ada (whitelist-only, now their most capable model) "shows that they have been advancing faster than we previously thought." <span class="why">Why worth a pitch: a self-reported acceleration curve from the lab itself, paired with a flagship internal model gated from public view — the empirical backbone for every pacing/RSI debate. The reportable hinge: these numbers include models the public can't test, so OpenAI is effectively asking to be trusted on the slope. Good complement to the Altman-agency pitch above.</span></li>
+
+<li><span class="item-title">Microsoft reverse-engineers real agentic cyberattacks — and prices out the inference cost</span>
+<span class="source"><a href="https://www.techmeme.com/261224/p9#a261224p9">Microsoft Security Blog</a></span>
+Microsoft analyzed hundreds of exposed attacker-controlled servers to document how hackers wire LLM agents into live operations, and to <mark>estimate the inference cost of agentic attacks</mark>. <span class="why">Why a warning shot: this is forensic, real-world data on AI-enabled offense — the operational tail of the CrowdStrike-91x / Marsh-claims wave you've tracked, and a rare attempt to quantify the economics of autonomous attacks. The "how cheap is a botnet-of-agents now" figure is the newsworthy datapoint.</span></li>
+
+<li><span class="item-title">TTP: a16z funneled hundreds of millions into AI "nudify" and companion apps</span>
+<span class="source"><a href="https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03">FT</a></span> <span class="source"><a href="https://finance.biggo.com/news/8d7ba715-18c5-45dc-9872-5b51c22d5194">BigGo</a></span>
+A Tech Transparency Project report names a16z's exposure to "one-click undressing" and sex-chatbot firms — Ex-Human's Photify/Botify, Reface, Krea, Civitai — alongside its Character.AI ($150M Series A) and xAI stakes. <span class="why">Why a story: ties the most powerful AI VC to the deepfake-abuse and minor-harm litigation threads (C.AI teen-harm suits, the Disney asset-sale shield). A follow-the-money accountability piece on who bankrolls the nonconsensual-imagery layer.</span></li>
+
+<li><span class="item-title">Also worth a line</span>
+<span class="source"><a href="https://www.techmeme.com/261224/p22#a261224p22">NYT</a></span> The Pentagon's new cyber strategy embeds private contractors deeper into offensive operations via <mark>"Cyber Effects as a Service"</mark> — a privatized-offense story worth scrutiny on oversight.
+<span class="source"><a href="https://www.techmeme.com/261224/p21#a261224p21">NBC</a></span> Trump says he'll sign the unanimously-passed chip export-controls bill despite warning it "can cause lots of problems"; lawmakers already drafting tougher 2027 bills (<a href="https://www.techmeme.com/261224/p18#a261224p18">Politico</a>).
+<span class="source"><a href="https://www.techmeme.com/261224/p16#a261224p16">Reuters</a></span> A Dutch court ordered Meta to halt smart-glasses sales over covert-filming/privacy risks or face €100K/day — a surveillance-hardware precedent.
+<span class="source"><a href="https://www.techmeme.com/261224/p17#a261224p17">The Information</a></span> Ex-DeepMind researcher Wu Yonghui is leaving ByteDance after being replaced atop its Seed AI unit — leadership churn at China's top consumer-AI shop.</li>
+
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25"/></svg> LessWrong & Safety Discourse</h2>
+<ul>
+
+<li><span class="item-title">"Dec 20–23, 2026: Business as usual" — a plain-English catalog of how insane the week was</span>
+<span class="source"><a href="https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual">LessWrong</a></span>
+Jacob Pfau: "if you describe what's happening inside an AI lab right now, in plain English, a perfectly natural reaction is 'THIS IS FUCKING INSANE.'" Zvi's AI #200 piggybacks on it, noting he still hasn't gotten to the METR reports, the new Claude Constitution, Anthropic resuming training (Model 8), GPT-Ada, or the <mark>full Write Wedding report</mark> OpenAI dropped overnight — "and it is wild." <span class="why">Why read: the clearest signal that even the field's dedicated chroniclers can't keep up — a framing device for a story on the information-overload collapse in AI oversight itself.</span></li>
+
+<li><span class="item-title">AI Futures Project: "Brake before reaching the cliff"</span>
+<span class="source"><a href="https://blog.aifutures.org/p/brake-before-reaching-the-cliff">AI Futures</a></span>
+A detailed argument that labs are a bus racing toward the RSI "cliff," that transparency/liability/"test-before-deployment" are all insufficient half-measures, and that the only adequate response is to brake now — full R&D pause, compute caps, R&D deployment freezes, or banning AI-for-AI-R&D. Notes Anthropic now writes ~50x more code per person than a year ago and expects RSI as soon as 2027. <span class="why">Why read: the sharpest statement of the pacing case as Altman floats a capability-limits agency — a useful foil, and a taxonomy of brake mechanisms for policy coverage.</span></li>
+
+<li><span class="item-title">Neel Nanda becomes the latest senior researcher to quit with an ominous warning</span>
+<span class="source"><a href="https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop">Zvi</a></span>
+Flagged in AI #200's "Ominous Warnings From Departing Lab Employees" — adds to the Mrinank Sharma / Jaan Tallinn / Jack Clark chorus. <span class="why">Why a line: a DeepMind interpretability lead departing with a warning extends the insider-defection thread and is a reportable interview target.</span></li>
+
+<li><span class="item-title">"Elasticity of substitution: an extremely underrated concept"</span>
+<span class="source"><a href="https://www.lesswrong.com/posts/4rhgwcagJwQGnEhhq/elasticity-of-substitution-an-extremely-underrated-concept">LessWrong</a></span>
+An argument that whether safety-concerned people should work inside labs hinges on whether inside/outside work are substitutes or complements — differential AI uplift inside labs may actually imply <mark>fewer</mark> such people should join them if external pressure is complementary. <span class="why">Why read: a crisp conceptual tool for the perennial "should I work at a frontier lab" debate — pairs with the EA Forum's "<a href="https://forum.effectivealtruism.org/posts/FNHL5gmsrqDRGHxDi/timelines-alone-don-t-make-the-case-for-focusing-on-ai">Timelines alone don't make the case for focusing on AI</a>," which argues short timelines don't settle whether safety work is net-positive at all.</span></li>
+
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
