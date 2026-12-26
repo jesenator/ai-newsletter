@@ -49,9 +49,7 @@ def print_overview(newsletters, send_email: bool, test_mode: bool):
     print(f"   Model: {nl.model}")
     print(f"   Sources: {len(nl.sources)}")
     print(f"   Folder: data/{folder_id}/")
-    print(f"   Recipients ({len(nl.emails)}):")
-    for email in nl.emails:
-      print(f"     - {email}")
+    print(f"   Recipients: {len(nl.emails)}")
     # print(f"   Prompt: \n\n{'-'*40}\n{nl.prompt}\n\n{'-'*40}\n\n")
     print()
   print(f"{'='*60}")
@@ -141,13 +139,15 @@ async def main():
         log_warning(msg)
       else:
         subject = f"{newsletter_config.name} - {now_pacific().strftime('%B %d, %Y')}"
-        for email in newsletter_config.emails:
+        # Never print addresses: this repo is public, so its Actions logs are too
+        total = len(newsletter_config.emails)
+        for i, email in enumerate(newsletter_config.emails, 1):
           if send_email(subject, content, email):
-            print(f"Newsletter sent to {email}")
+            print(f"Newsletter sent to recipient {i} of {total}")
             sent_emails.append(email)
             log_email(email, True)
           else:
-            print(f"Failed to send email to {email}")
+            print(f"Failed to send email to recipient {i} of {total}")
             log_email(email, False, "send_email returned False")
             if newsletter_config.name not in failed:
               failed.append(newsletter_config.name)
