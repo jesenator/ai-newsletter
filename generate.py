@@ -1,6 +1,8 @@
 """Newsletter generation functions."""
 
 import os
+import re
+from html import escape
 from pathlib import Path
 
 from agents import ModelSettings
@@ -14,7 +16,7 @@ from utils import load_recent_newsletters_for_prompt, load_reference_newsletter,
 from notion import NewsletterConfig
 from config import (
   CADENCE, DEFAULT_CADENCE,
-  OTHER_SOURCE_MAX_CHARS, REFERENCE_NEWSLETTER_FILE,
+  OTHER_SOURCE_MAX_CHARS, REFERENCE_NEWSLETTER_FILE, FEEDBACK_BANNER,
 )
 from logger import log_info, log_error, log_prompt, log_generation
 
@@ -31,6 +33,27 @@ def append_footer(html_content: str) -> str:
   if '</body>' in html_content:
     return html_content.replace('</body>', FOOTER_HTML + '</body>')
   return html_content + FOOTER_HTML
+
+BANNER_HTML = '''
+<div style="margin: 0 0 20px; padding: 12px 16px; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; font-size: 15px; line-height: 1.5; color: #1a1a1a;">
+  <strong>Quick favor: is this newsletter useful to you?</strong> <a href="{url}" style="color: #1d4ed8; text-decoration: underline;">Take the 1-minute survey</a>. It'll shape what I change next.
+</div>
+'''
+
+def add_feedback_banner(html_content: str, newsletter_id: str, today: str) -> str:
+  """Put the survey banner above the title, on its one day and newsletter only.
+
+  Use it on the emailed copy, not the saved one: saved issues go into later prompts, and the
+  model could start copying the banner.
+  """
+  b = FEEDBACK_BANNER
+  if not b["form_url"] or today != b["date"] or newsletter_id.replace('-', '') != b["newsletter_id"]:
+    return html_content
+  banner = BANNER_HTML.replace("{url}", escape(b["form_url"], quote=True))
+  new, count = re.subn(r'(?=<h1\b)', lambda _: banner, html_content, count=1)
+  if not count:
+    new = re.sub(r'<body[^>]*>', lambda m: m.group(0) + banner, html_content, count=1)
+  return new
 
 def send_email(subject: str, html_content: str, to_email: str):
   api_key = os.getenv('SENDGRID_API_KEY')

@@ -16,3 +16,10 @@ CADENCE = {
   },
 }
 DEFAULT_CADENCE = "Daily"
+
+# One-day survey banner at the top of one newsletter's emails. Off while form_url is empty.
+FEEDBACK_BANNER = {
+  "date": "2027-01-05",  # Pacific
+  "newsletter_id": "2e949c95bdef807f82c7f52f57f51788",  # Jesse's AI Newsletter
+  "form_url": "",
+}

@@ -25,6 +25,7 @@ from generate import (
   get_newsletter_data_dir,
   send_email,
   append_footer,
+  add_feedback_banner,
 )
 from utils import clean_html_output, open_in_browser, save_newsletter, now_pacific
 from notion import fetch_newsletters, update_log, format_log_entry
@@ -141,8 +142,9 @@ async def main():
         subject = f"{newsletter_config.name} - {now_pacific().strftime('%B %d, %Y')}"
         # Never print addresses: this repo is public, so its Actions logs are too
         total = len(newsletter_config.emails)
+        email_html = add_feedback_banner(content, newsletter_config.page_id, current_date)
         for i, email in enumerate(newsletter_config.emails, 1):
-          if send_email(subject, content, email):
+          if send_email(subject, email_html, email):
             print(f"Newsletter sent to recipient {i} of {total}")
             sent_emails.append(email)
             log_email(email, True)
