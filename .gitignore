@@ -19,3 +19,6 @@ __pycache__/
 
 # Logs
 newsletter.log
+
+# Local copies of the Notion prompts (personal, and this repo is public)
+prompts/

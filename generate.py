@@ -174,15 +174,8 @@ TODAY'S DATE: {day_of_week}, {current_date}
 </reference_newsletter>
 """
 
-  print("\033[94mSystem prompt:\033[0m")
-  print("\033[94m" + "-" * 40 + "\033[0m")
-  print("\033[96m" + system_prompt + "\033[0m")
-  print("\033[94m" + "-" * 40 + "\033[0m")
-  print("\033[93mUser prompt:\033[0m")
-  print("\033[93m" + "-" * 40 + "\033[0m")
-  print("\033[33m" + user_prompt + "\033[0m")
-  print("\033[93m" + "-" * 40 + "\033[0m")
-
+  # Prompts go to the local log file only, never stdout: this repo is public, so its Actions
+  # logs are too, and prompts can hold personal details
   log_prompt(f"SYSTEM PROMPT for {newsletter_config.name}", system_prompt)
   log_prompt(f"USER PROMPT for {newsletter_config.name}", user_prompt)
   return (system_prompt, user_prompt)
@@ -199,7 +192,11 @@ async def generate_newsletter_for_config(newsletter_config: NewsletterConfig):
   system_prompt, user_prompt = build_prompt(newsletter_config)
   model_settings = ModelSettings(
     parallel_tool_calls=True,
-    extra_body={'reasoning': {'effort': 'medium'}},
+    extra_body={
+      'reasoning': {'effort': 'medium'},
+      # Each research round re-sends all the sources. Caching makes the repeats far cheaper.
+      'cache_control': {'type': 'ephemeral'},
+    } if newsletter_config.model.startswith('anthropic/') else {'reasoning': {'effort': 'medium'}},
   )
 
   agent = Agent(

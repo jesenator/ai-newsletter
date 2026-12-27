@@ -1,0 +1,1 @@
+Made by [Jesse Gilbert](https://jessewgilbert.com). Written by {model}, with [this prompt and sources](https://jessegilbert.notion.site/44349c95bdef81b18de7ded3294ca5e3), and [this code](https://github.com/jesenator/ai-newsletter). Reply or comment to give feedback, or to request a personalized AI newsletter.

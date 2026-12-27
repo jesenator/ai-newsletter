@@ -45,6 +45,13 @@ General settings in `config.py`:
 - `RECENT_NEWSLETTERS_TO_INCLUDE` - number of past newsletters to check for duplicates
 - `REFERENCE_NEWSLETTER_FILE` - optional HTML file to use as format reference
 
+## Public Substack version
+
+`publish_substack.py` writes a separate public issue and posts it to
+[jesseainewsletter.substack.com](https://jesseainewsletter.substack.com). Its prompt, sources and
+model come from the Notion row with status `Substack`, and `docs/substack.md` covers setup. It is off
+unless the Actions variable `SUBSTACK_MODE` is `draft` or `publish`.
+
 ## Output
 
 Generated newsletters saved to `data/{newsletter_id}/newsletter_YYYY-MM-DD.html`

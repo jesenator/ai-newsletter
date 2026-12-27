@@ -12,6 +12,8 @@ from logger import log_usage, log_info
 
 MODEL_PRICING: dict[str, tuple[float, float]] = {
   # (input_price, output_price) per million tokens
+  "anthropic/claude-opus-5.6": (4.0, 20.0),
+  "anthropic/claude-opus-4.8": (5.0, 25.0),
   "anthropic/claude-opus-4.5": (5.0, 25.0),
   "anthropic/claude-sonnet-4.5": (3.0, 15.0),
   "anthropic/claude-haiku-4.5": (1.0, 5.0),
@@ -31,8 +33,10 @@ class UsageStats:
   input_tokens: int = 0
   output_tokens: int = 0
   requests: int = 0
+  cached_tokens: int = 0  # part of input_tokens that was read from the prompt cache
 
-  def add(self, input_tokens: int, output_tokens: int) -> None:
+  def add(self, input_tokens: int, output_tokens: int, cached_tokens: int = 0) -> None:
+    self.cached_tokens += cached_tokens
     self.input_tokens += input_tokens
     self.output_tokens += output_tokens
     self.requests += 1
@@ -41,6 +45,7 @@ class UsageStats:
     self.input_tokens = 0
     self.output_tokens = 0
     self.requests = 0
+    self.cached_tokens = 0
 
   def to_dict(self) -> dict:
     return {
@@ -48,6 +53,7 @@ class UsageStats:
       "output_tokens": self.output_tokens,
       "total_tokens": self.input_tokens + self.output_tokens,
       "requests": self.requests,
+      "cached_tokens": self.cached_tokens,
     }
 
 
@@ -100,7 +106,9 @@ class Agent:
     )
     for response in result.raw_responses:
       if response.usage:
-        self._usage.add(response.usage.input_tokens, response.usage.output_tokens)
+        details = response.usage.input_tokens_details
+        cached = (details.cached_tokens if details else 0) or 0
+        self._usage.add(response.usage.input_tokens, response.usage.output_tokens, cached)
     return result
 
   def get_usage(self) -> dict:
@@ -108,7 +116,9 @@ class Agent:
 
   def get_cost(self) -> float:
     pricing = get_pricing_for_model(self._model_name)
-    input_cost = (self._usage.input_tokens / 1_000_000) * pricing[0]
+    # Estimate: cached input at a tenth of the price (slightly high), cache writes not added
+    billed_input = self._usage.input_tokens - 0.9 * self._usage.cached_tokens
+    input_cost = (billed_input / 1_000_000) * pricing[0]
     output_cost = (self._usage.output_tokens / 1_000_000) * pricing[1]
     return input_cost + output_cost
 
@@ -121,7 +131,7 @@ class Agent:
     print(f"\n\033[36m--- Usage Summary ---\033[0m")
     print(f"Model: {self._model_name}")
     print(f"Requests: {usage['requests']}")
-    print(f"Input tokens: {usage['input_tokens']:,}")
+    print(f"Input tokens: {usage['input_tokens']:,} ({usage['cached_tokens']:,} cached)")
     print(f"Output tokens: {usage['output_tokens']:,}")
     print(f"Total tokens: {usage['total_tokens']:,}")
     print(f"\033[32mEstimated cost: ${cost:.4f}\033[0m")
