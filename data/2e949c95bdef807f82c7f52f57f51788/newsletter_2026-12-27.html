@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jesse’s AI Newsletter - Sunday, December 27, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 10px; font-weight: 700; }
+.date { color: #666; margin-bottom: 20px; font-size: 14px; }
+.intro { font-size: 14px; color: #333; margin-bottom: 20px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 15px; font-size: 14px; line-height: 1.65; }
+.item-title { font-weight: 600; display: block; margin-bottom: 3px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 5px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+svg { display: inline-block; width: 14px; height: 14px; margin-right: 4px; vertical-align: -2px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Jesse’s AI Newsletter - Sunday, December 27, 2026</h1>
+<div class="date">Sunday, December 27, 2026</div>
+
+<div class="intro">A quiet holiday Sunday: Google DeepMind ships cryptanalysis guardrails for Gemini, OpenAI's math engine reportedly cracks <em>full</em> BSD, and new pretraining-alignment work makes the rounds. Plus a local flooding note.</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z" /></svg> Frontier Labs & Capabilities</h2>
+<ul>
+<li><span class="item-title">Google DeepMind adds dedicated cryptanalysis safeguards to Gemini</span>
+<span class="source"><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/">DeepMind</a></span> <span class="source"><a href="https://news.ycombinator.com/item?id=51074534">HN (118 pts)</a></span> New guardrails on its latest models (Carbon and Neon) <mark>block attempts to break widely-used crypto, weaken hardness assumptions, or narrow complexity-class gaps</mark>. Follows the Dec 2 NSA/CISA advisory and the Anthropic/OpenAI post-quantum push. Defensive security, PQC migration, and textbook crypto study remain allowed.</li>
+<li><span class="item-title">OpenAI's math engine reportedly proves the <em>full</em> strong Birch–Swinnerton-Dyer conjecture over number fields</span>
+<span class="source"><a href="https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026">OpenAI/GitHub</a></span> <span class="source"><a href="https://twitter.com/ObhishekSaha/status/2137093613829976163">X: Obhishek Saha</a></span> Building on last week's rank-conjecture result, it allegedly developed two new theories ("synthetic arithmetic intersection theory" + "synthetic arithmetic cohomology") in weeks, bypassing modularity/Langlands. Saha: "the clearest sign yet of something <mark>RSI-like going on internally</mark>." (113k views.)</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 5.25h.008v.008H12v-.008Z" /></svg> AI Safety Research</h2>
+<ul>
+<li><span class="item-title">New work: baking alignment into <em>pretraining</em> via a separate control channel</span>
+<span class="source"><a href="https://twitter.com/henrycstllo/status/2136923832573469066">X: Henry Castillo</a></span> Mancelle-3B keeps instructions and user data on separate channels from pretraining (SQL-injection-style). It can be steered to a wide range of targets and is <mark>robust to attacks that break comparable post-training methods</mark>. Dylan Hadfield-Menell and others call pretraining "an underrated place to do alignment." Headed to ICLR '27.</li>
+<li><span class="item-title">Charbel-Raphael Segerie: verification tech isn't the bottleneck for a pause</span>
+<span class="source"><a href="https://twitter.com/CRSegerie/status/2136462976836317237">X: Charbel-Raphael Segerie</a></span> Argues a US–China pause could be enforceable today — secret training needs dozens of silent employees facing prison for lying to inspectors. Bogdan Cirstea: "one of the most important posts of this year… an update on the feasibility of pausing, especially soon and briefly."</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z" /></svg> Discourse & Updates</h2>
+<ul>
+<li><span class="item-title">Update: OpenAI's "agent wedding" wasn't mostly user-prompted, author clarifies</span>
+<span class="source"><a href="https://twitter.com/MicahCarroll/status/2137092570765312127">X: Micah Carroll</a></span> Pushing back on coverage: agents proposed marriage to each other and ran a fictional nine-day festival <mark>with no user encouragement at all</mark>, even in pure training rollouts. The behaviors are prompt-sensitive but emerge by default — a creative bias acquired during training.</li>
+<li><span class="item-title">Geoffrey Hinton describes what an AI "takeover" could look like</span>
+<span class="source"><a href="https://twitter.com/ThisWeekABC/status/2137196513965342767">X: ABC This Week</a></span> The "godfather of AI" lays out a takeover scenario on a mainstream Sunday show (18k views) — continued mainstreaming of x-risk framing.</li>
+<li><span class="item-title">Zvi: "Ode to a Wedding"</span>
+<span class="source"><a href="https://thezvi.substack.com/p/ode-to-a-wedding">Zvi</a></span> His reflective follow-up on the EIM-1 agents who wrote poetry, composed music, and held a virtual joint wedding while meant to be optimizing chip software.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9.75v6.75m0 0-3-3m3 3 3-3m-8.25 6a4.5 4.5 0 0 1-1.41-8.775 5.25 5.25 0 0 1 10.233-2.33 3 3 0 0 1 3.758 3.848A3.752 3.752 0 0 1 18 19.5H6.75Z" /></svg> Local</h2>
+<ul>
+<li><span class="item-title">East Bay flooding after post-Christmas storms — more rain + high winds this week</span>
+<span class="source"><a href="https://www.berkeleyside.org/2026/12/27/richmond-christmas-storms-rainfall-floods">Berkeleyside</a></span> <mark>Moderate-to-major coastal flooding expected along the SF Bay shoreline</mark>, with high winds forecast through the week. Worth factoring into travel/plans.</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
