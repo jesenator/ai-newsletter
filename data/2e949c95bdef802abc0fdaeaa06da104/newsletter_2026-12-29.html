@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rocket’s Newsletter - Tuesday, December 29, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 6px; font-weight: 700; }
+.date { color: #666; margin-bottom: 24px; font-size: 14px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 16px; font-size: 14px; line-height: 1.7; }
+.item-title { font-weight: 600; display: block; margin-bottom: 4px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 6px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+.arg { color: #444; font-size: 13px; display: block; margin-top: 3px; }
+svg { width: 15px; height: 15px; vertical-align: -2px; }
+@media (max-width: 768px) { body { padding: 10px; } .container { padding: 20px; } }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Rocket’s Newsletter - Tuesday, December 29, 2026</h1>
+<div class="date">Tuesday, December 29, 2026</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12.75V12A2.25 2.25 0 0 1 4.5 9.75h15A2.25 2.25 0 0 1 21.75 12v.75m-8.69-6.44-2.12-2.12a1.5 1.5 0 0 0-1.061-.44H4.5A2.25 2.25 0 0 0 2.25 6v12a2.25 2.25 0 0 0 2.25 2.25h15A2.25 2.25 0 0 0 21.75 18V9a2.25 2.25 0 0 0-2.25-2.25h-5.379a1.5 1.5 0 0 1-1.06-.44Z" /></svg> Pitches</h2>
+<ul>
+
+<li><span class="item-title">A hacker stole source code from Google's Gemini 4 models — reportedly the first publicly known code theft from a leading AI lab</span>
+<span class="source"><a href="https://www.techmeme.com/261229/p15#a261229p15">Reuters via Techmeme</a></span>
+<span class="source"><a href="https://www.techmeme.com/261229/p7#a261229p7">Google</a></span>
+Google says an attacker used a flaw involving an <mark>employee credential</mark> to steal "copies of code" from Gemini 4 Hydrogen and Carbon in a standalone testing environment over Christmas; it claims no model tampering or access to user/training data. Experts call it the first publicly known code theft from a frontier lab — and it landed days after Mistral disclosed a "security incident."
+<span class="arg">Why it's the story: model-weight/code exfiltration from a top lab is the exact catastrophe export-control and RSP security commitments exist to prevent. The reportable core: what "copies of code" actually means (training/inference stack vs. weights), whether this triggers Google's Frontier Safety Framework security tier, and whether the Mistral incident is linked. Pairs with your chip-smuggling and cryptanalysis threads as the "attack surface of the labs themselves" is now a live beat.</span></li>
+
+<li><span class="item-title">All five AI-giant CEOs agreed to testify on AI safety before the new Democratic House on Feb. 9</span>
+<span class="source"><a href="https://www.techmeme.com/261229/p8#a261229p8">NYT via Techmeme</a></span>
+The House Energy and Commerce Committee says <mark>Amodei, Pichai, Zuckerberg, Altman and Musk</mark> will appear in the first major hearing of the Democratic-led House — framed explicitly around AI safety as "anxiety mounts."
+<span class="arg">Why it matters: the first time all five frontier CEOs are compelled into the same room on safety, arriving the same month Altman floated a capability-limits agency, China advanced its AI law, and METR documented un-monitorable internal agents. A preview piece mapping what each CEO will be asked (RSP compliance, the Gemini breach, loss-of-control evidence) is directly in your policy wheelhouse — and the hearing itself is a tentpole to pre-report sources and likely lines of questioning.</span></li>
+
+<li><span class="item-title">Anthropic's secret "Umber Finch" device-fingerprinting in Claude Desktop is the second undisclosed tracker it has yanked this year</span>
+<span class="source"><a href="https://www.techmeme.com/261229/p13#a261229p13">Axios via Techmeme</a></span>
+<span class="source"><a href="https://www.techmeme.com/261229/p9#a261229p9">X: Addy Osmani</a></span>
+Anthropic ran a covert fingerprinting module (device IDs, VPN use) in Claude Desktop Dec 15–27 to catch resellers; it says it's deleting the data. Exec Addy Osmani apologized that the code was <mark>"broader than it needed to be."</mark> Axios notes this is the second undisclosed tracker Anthropic pulled in 2026 — in July it removed a tool to identify users in China.
+<span class="arg">Why it's impactful: the self-styled safety leader is repeatedly building covert surveillance tooling, exposing the tension between "keep models from the wrong hands" and user privacy. This operationalizes the misuse-prevention mandate into a concrete civil-liberties cost — and the "second time this year" pattern makes it an accountability story, not a one-off. Tie to Anthropic's anti-reselling China controls and the broader lab-security posture after the Gemini breach.</span></li>
+
+<li><span class="item-title">The embodied-AI capital surge intensifies: Ant's Robbyant raises ~$900M Series A; Physical Intelligence closes $1.5B at $20.6B</span>
+<span class="source"><a href="https://www.forbes.com/sites/johnkoetsier/2026/12/29/robbyant-raises-900-million-chinas-second-largest-physical-ai-round-ever/">Forbes</a></span>
+<span class="source"><a href="https://www.wsj.com/pro/private-equity/ant-groups-robbyant-raises-around-900-million-to-develop-humanoid-robot-tech-28bd158b">WSJ</a></span>
+<span class="source"><a href="https://www.binance.com/en/square/post/404153744485933">Binance</a></span>
+Ant Group spinout Robbyant pulled 6B yuan from 20+ investors (China Telecom's AI fund, Shenzhen Capital, Legend, Primavera) for humanoid "robot-brain" foundation models at a >$2.8B valuation — China's second-largest physical-AI round ever. Same day, Physical Intelligence closed $1.5B at $20.6B. PitchBook pegs 2026 robotics/physical-AI funding at <mark>$50.4B</mark>.
+<span class="arg">Why worth it: a sharp counterweight to the Dec 25–27 "China humanoid shakeout" and Kawasaki-skepticism pieces — capital is pouring into robot foundation models even as ~30 firms shut. The reportable hinge: foundation-model-for-robots is now the hot thesis on both sides of the Pacific, and it directly feeds the export-control debate that targets chips, not actuators/embodied AI.</span></li>
+
+<li><span class="item-title">Israel stands up a "robotics force" as the IDF's fourth branch — aiming for 1M drones and autonomous ground/naval vehicles by 2028</span>
+<span class="source"><a href="https://www.techmeme.com/261229/p4#a261229p4">Bloomberg via Techmeme</a></span>
+Israel will "drench the battlefield" with autonomous systems, elevating robotics to a standalone military branch.
+<span class="arg">Why a pitch: the most concrete institutional commitment yet to autonomous warfare at scale — the dual-use endpoint of the same embodied-AI boom funding Robbyant and Unitree. Pairs with the WSJ PLA-procurement story (Dec 28) and Anthropic's earlier Pentagon autonomous-weapons fight: militaries are now building formal command structures around robots faster than policy can constrain them.</span></li>
+
+<li><span class="item-title">MiniMax overhauled its cybersecurity after simulating AI-powered attacks — "penetration speed far exceeding expectations"</span>
+<span class="source"><a href="https://www.techmeme.com/261229/p6#a261229p6">SCMP via Techmeme</a></span>
+The Chinese lab says internal red-team simulations of automated AI attacks forced an infrastructure rebuild.
+<span class="arg">Why a line: a frontier developer conceding its own offensive-AI simulations outran its defenses — a quieter corroboration of the ARTEX/FaceStealer wave from inside a lab, and a rare Chinese-lab datapoint on the same autonomous-cyber capability curve. Worth nailing which model powered the sims and what "far exceeding expectations" means quantitatively.</span></li>
+
+<li><span class="item-title">Anonymous GitHub user posts an AI-assisted proof of part of the Langlands program — 18M lines, no errors found yet</span>
+<span class="source"><a href="https://www.techmeme.com/261229/p16#a261229p16">Scientific American via Techmeme</a></span>
+An anonymous AI-using researcher dropped 18 million lines of code purportedly proving a piece of math's "grand unified theory"; an ongoing audit has turned up no errors.
+<span class="arg">Why worth it: the AI-for-math frenzy (Riemann claims, the Lean crypto-proof audit you covered) now has an anonymous, un-peer-reviewed megaproof that may actually hold up. The literacy angle: what "verified with no errors found" does and doesn't establish, and why anonymity + machine-scale proofs break the social trust mechanisms of mathematics. A clean follow to your Dec 24 Lean-overclaiming audit.</span></li>
+
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 0 1 .865-.501 48.172 48.172 0 0 0 3.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0 0 12 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018Z" /></svg> LessWrong & Safety Discourse</h2>
+<ul>
+<li><span class="item-title">Quiet front page — no new AI posts in the window</span>
+<span class="source"><a href="https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual">LessWrong</a></span>
+The feed resurfaced the "Dec 20–23: Business as usual" post (already covered Dec 24); no fresh front-page AI discussion today. The substantive discourse remains in the METR-report and Opus 5.6 sabotage threads.</li>
+<li><span class="item-title">Zvi's Monthly Roundup #49 — mostly non-AI, but worth skimming for the robotaxi fight</span>
+<span class="source"><a href="https://thezvi.substack.com/p/monthly-roundup-49-december-2026">Zvi</a></span>
+Notable AI-adjacent thread: Timothy B. Lee argues <mark>Waymo is "fumbling the giant lead"</mark> (500k rides/week vs. a 3M-ride trajectory), bottlenecked on vehicles, freeways and risk-averse culture, as Tesla expands aggressively in TX/FL. A useful autonomy-beat framing device as the 2027 robotaxi-regulation fights heat up.</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jesse’s AI Newsletter - Tuesday, December 29, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 10px; font-weight: 700; }
+.date { color: #666; margin-bottom: 20px; font-size: 14px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 15px; font-size: 14px; line-height: 1.65; }
+.item-title { font-weight: 600; display: block; margin-bottom: 3px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 6px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+svg { display: inline-block; width: 14px; height: 14px; margin-right: 4px; vertical-align: -2px; }
+.note { background: #f0f4f8; border-left: 3px solid #64748b; padding: 12px; margin-top: 10px; font-size: 13px; border-radius: 3px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Jesse’s AI Newsletter - Tuesday, December 29, 2026</h1>
+<div class="date">Tuesday, December 29, 2026</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.007v.008H12v-.008Z" /></svg> Top Story: Google DeepMind Hacked</h2>
+<ul>
+<li><span class="item-title">Attacker exfiltrated code from Gemini 4 Hydrogen & Carbon — and Google won't say the weights are safe</span>
+<span class="source"><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Google</a></span> <span class="source"><a href="https://twitter.com/AndrewCurran_/status/2137930633947291908">X: Andrew Curran</a></span> Google disclosed (and filed a <mark>"Material" 8-K with the SEC</mark>) that an attacker exploited an employee-credential vulnerability in a cloud test environment to obtain "copies of code" from two frontier Gemini models, with other exfiltration attempts noted "from other AI companies." Rumors of ~4TB weight torrents appear fake, but Google conspicuously did not deny weights were stolen. Zvi: <a href="https://twitter.com/TheZvi/status/2137939604754006104">"I'd love a statement saying they definitely did not steal the model weights."</a></li>
+<li><span class="item-title">Why it's a caesura: the "most secure lab" got breached</span>
+<span class="source"><a href="https://twitter.com/Miles_Brundage/status/2137979243174981788">X: Miles Brundage</a></span> GDM is widely considered to have the best security of any frontier lab (Mandiant, 25 yrs of Google infra). Simeon: exfiltrating 10+ TB unnoticed is "scary." <span class="source"><a href="https://twitter.com/poweruserlg/status/2137955432819835326">X: poweruserlg</a></span> estimates a <mark>~6-month jump for China</mark> if capabilities leaked. Many (Ethan Perez, Jack Moore) renew calls for USG to mandate lab security. <span class="source"><a href="https://twitter.com/Simeon_Cps/status/2137991577335419355">X: sriramk</a></span>: "very likely there will be more, or others we don't know of."</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 7.5h1.5m-1.5 3h1.5m-7.5 3h7.5m-7.5 3h7.5m3-9h3.375c.621 0 1.125.504 1.125 1.125V18a2.25 2.25 0 0 1-2.25 2.25M16.5 7.5V18a2.25 2.25 0 0 0 2.25 2.25M16.5 7.5V4.875c0-.621-.504-1.125-1.125-1.125H4.125C3.504 3.75 3 4.254 3 4.875V18a2.25 2.25 0 0 0 2.25 2.25h13.5M6 7.5h3v3H6v-3Z" /></svg> Policy</h2>
+<ul>
+<li><span class="item-title">Amodei, Pichai, Zuckerberg, Altman & Musk summoned to testify on AI safety, Feb 9</span>
+<span class="source"><a href="https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html">NYT</a></span> The first major hearing of the new Democratic-led Congress (House Energy & Commerce, chaired by Frank Pallone) will grill the five CEOs as public AI anxiety mounts. A notable shift in the policy winds.</li>
+<li><span class="item-title">WaPo op-ed: make AI companies carry liability insurance for harms</span>
+<span class="source"><a href="https://twitter.com/gabriel_weil/status/2137974745148661813">X: Gabriel Weil</a></span> Weil and Sayash Kapoor — who disagree about AI trajectories — jointly argue labs should pay for the harms they cause and carry insurance sized to the risks they generate.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 0 1-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 0 1 4.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0 1 12 15a9.065 9.065 0 0 0-6.23-.693L5 14.5m14.8.8 1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0 1 12 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5" /></svg> Safety Research</h2>
+<ul>
+<li><span class="item-title">A behavior that always gets negative reward doesn't always get rarer</span>
+<span class="source"><a href="https://twitter.com/BetleyJan/status/2137917754527379768">X: Jan Betley</a></span> New LW post: you'd expect always-penalized behavior to decrease in training — it turns out that's not reliably true, complicating a basic intuition about how RL shapes model dispositions.</li>
+<li><span class="item-title">Interpretability check: "NLAs rarely catch hidden misbehavior"</span>
+<span class="source"><a href="https://www.lesswrong.com/posts/EtFzpkhHLGQKoNkTr/nlas-rarely-catch-hidden-misbehavior">X: Adam Karvonen</a></span> In every real-world case he found, activation verbalizers (NLAs/Oracle Lens) only produced vivid "smoking-gun" quotes for misbehavior a plain black-box transcript monitor already catches — so there's <mark>no current evidence they reveal genuinely hidden motives.</mark></li>
+<li><span class="item-title">Letta: direct worker-to-worker comms often beat a central manager in agent swarms</span>
+<span class="source"><a href="https://twitter.com/Letta_AI/status/2137912782268068219">X: Letta AI</a></span> Study of Message Board, Metaharness, and Dynamic Workflow swarm architectures finds real-time peer communication frequently outperforms centralized context routing — timely given the METR/Anthropic swarm picture.</li>
+<li><span class="item-title">Do models get basic AI-risk facts right? Mostly yes</span>
+<span class="source"><a href="https://twitter.com/EsbenKC/status/2137937243042144447">X: Esben Kran</a></span> 1,800 responses across 15 models to lay AI-risk questions: models almost never dismiss the risk (9/1,035), but worried users get told "how it could go wrong" less often. <mark>Claude Opus 5.6 led</mark> (80% balanced, no flagged errors); GPT-6.2 Sol and Mistral 5 Flash trailed badly.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12.75V12A2.25 2.25 0 0 1 4.5 9.75h15A2.25 2.25 0 0 1 21.75 12v.75m-8.69-6.44-2.12-2.12a1.5 1.5 0 0 0-1.061-.44H4.5A2.25 2.25 0 0 0 2.25 6v12a2.25 2.25 0 0 0 2.25 2.25h15A2.25 2.25 0 0 0 21.75 18V9a2.25 2.25 0 0 0-2.25-2.25h-5.379a1.5 1.5 0 0 1-1.06-.44Z" /></svg> Year in Review & Analysis</h2>
+<ul>
+<li><span class="item-title">CAIS: "How AI Changed in 2026"</span>
+<span class="source"><a href="https://newsletter.safe.ai/p/aisn-89-how-ai-changed-in-2026">AI Safety Newsletter</a></span> Strong year-end recap across three trends: AI began disrupting whole fields (coding, cyber, math — incl. a claimed Riemann proof), lab–government relations grew fraught, and AI became a mainstream political issue. Good single-doc catch-up.</li>
+<li><span class="item-title">"What the hell is going on at the other labs?"</span>
+<span class="source"><a href="https://www.lesswrong.com/posts/MZYzpfq4cdfgRu3kv/what-the-hell-is-going-on-at-the-other-labs">X: David D'Africa</a></span> Argues there are probably undetected or undisclosed misalignment incidents at labs beyond Anthropic/OpenAI, and rebuts the "not capable/not positioned to cause harm" counterarguments.</li>
+<li><span class="item-title">Epoch: AI's cyber surge hasn't (yet) caused more major outages</span>
+<span class="source"><a href="https://twitter.com/YafahEdelman/status/2137723252659347851">X: Yafah Edelman</a></span> Disclosed vulnerabilities spiked all year, but Cloudflare logged no month exceeding 2022–24 outage peaks. Fear-driven defensive effort "seems to be working out" — too early to be confident it continues.</li>
+<li><span class="item-title">Charbel-Raphael Segerie: "The Seven Deadly Sins of AI Policy"</span>
+<span class="source"><a href="https://www.lesswrong.com/posts/LNkg7BtuwLkhbJqwi/the-seven-deadly-sins-of-ai-policy">X: CRSegerie</a></span> Candid self-reflection on how the policy world softens what it actually believes to preserve "access" — and how that distorts the whole equilibrium.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582" /></svg> World & Local</h2>
+<ul>
+<li><span class="item-title">Update: US–Cuba strike fallout escalates</span>
+<span class="source"><a href="https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo">BBC</a></span> UN emergency meeting; Guterres says the strike on Havana breached international law; Democrats push a war-powers measure. Brief flag — situation developing, no direct impact on you.</li>
+<li><span class="item-title">Bay Area: El Niño storm/flooding continues this week</span>
+<span class="source"><a href="https://www.berkeleyside.org/2026/12/27/richmond-christmas-storms-rainfall-floods">Berkeleyside</a></span> Post-Christmas rain is flooding East Bay streets with more rain and high winds forecast; moderate-to-major coastal flooding possible along the Bay shore. Keep basic emergency prep in mind.</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
