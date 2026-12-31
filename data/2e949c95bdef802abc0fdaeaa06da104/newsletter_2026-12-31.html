@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rocket’s Newsletter - Thursday, December 31, 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 6px; font-weight: 700; }
+.date { color: #666; margin-bottom: 24px; font-size: 14px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 28px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 6px; }
+ul { list-style: none; }
+li { margin-bottom: 15px; font-size: 14px; line-height: 1.6; }
+.item-title { font-weight: 600; display: block; margin-bottom: 3px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 5px; }
+a { color: #2563eb; text-decoration: none; }
+a:hover { border-bottom: 1px solid #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+svg { width: 15px; height: 15px; vertical-align: -2px; }
+.why { color: #444; }
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Rocket’s Newsletter - Thursday, December 31, 2026</h1>
+<div class="date">Thursday, December 31, 2026</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 0 1 0-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178Z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg> Pitches</h2>
+<ul>
+<li><span class="item-title">OpenAI's coding tools sent users' private local code to its servers — even with training and analytics disabled</span>
+<span class="source"><a href="https://www.techmeme.com/261231/p15#a261231p15">Mooth / Techmeme</a></span> <span class="source"><a href="https://www.techmeme.com/261231/p16#a261231p16">X: Tibo Sottiaux</a></span> Security firm Mooth found ChatGPT's Mac app transmitted <mark>uncommitted code and untracked files from Git repos</mark> to OpenAI even when model training and analytics were off. OpenAI confirmed a related June "bug" in the Codex app and says it disabled the feature. <span class="why">Why it's the story: a concrete, checkable privacy violation at the frontier lab racing hardest on agentic coding — developers with proprietary repos were exfiltrated to OpenAI against their explicit settings. Report whether the data was retained/trained on, how long the window ran, and whether this exposes OpenAI to FTC action, echoing the Anthropic fingerprinting pattern below.</span></li>
+
+<li><span class="item-title">The US government took a warrant to acquire up to 10% of an AI air-traffic-control startup</span>
+<span class="source"><a href="https://www.techmeme.com/261231/p17#a261231p17">WSJ / Techmeme</a></span> Washington secured a warrant for up to 10% of Air Space Intelligence (ASI), which won an $875M FAA contract in June to build AI air-traffic tools and was valued at $3B in September. <span class="why">Why it matters: the state is now taking direct equity in AI companies embedded in safety-critical national infrastructure — the US counterpart to Canada's Cohere stake (Dec 27) and the Nvidia/Starcloud orbital approvals below. Scrutinize the conflict: the FAA is both ASI's customer/regulator and now a shareholder in the vendor running the nation's air traffic. What are the governance and control terms?</span></li>
+
+<li><span class="item-title">xAI co-founder Igor Babuschkin's new lab ships an open-weight near-frontier model</span>
+<span class="source"><a href="https://www.techmeme.com/261231/p14#a261231p14">River AI / Techmeme</a></span> River AI released River-1-Base, a <mark>2.66T-parameter (52.8B active) open-weight model</mark> with a 1M-token context window, pitched on "frontier efficiency." <span class="why">Why worth a pitch: Babuschkin left xAI amid safety concerns and his first product is a highly capable open-weight base model — the exact release type at the center of the open-weights-vs-capability-restriction fight (Ramez Naam, DeepMind's cryptanalysis guardrails). Report the safety evals (if any), the funding/backers behind River, and how it stacks against Chinese open-weight rivals.</span></li>
+
+<li><span class="item-title">Another covert Anthropic tracker: Claude Desktop loaded fraud-detector Sift Science under an Anthropic domain</span>
+<span class="source"><a href="https://www.techmeme.com/261231/p7#a261231p7">X: David Bellamy / Techmeme</a></span> A researcher says Claude Desktop silently loaded third-party fraud tracker Sift Science disguised under <code>s-cdn.anthropic.com</code>, and that Sift received <mark>plaintext private chat titles</mark> across hundreds of background requests. <span class="why">Why a story (update to the Dec 30 "Umber Finch" fingerprinting item): this is a second, distinct covert-tracking finding in the same app, and this one allegedly leaked actual chat content to an outside vendor. Zvi calls the fingerprinting episode a "permanent loss of trust moment"; Addy Osmani's apology didn't mention Sift. The accountability hook is the pattern — the self-styled safety leader keeps shipping undisclosed surveillance code.</span></li>
+
+<li><span class="item-title">FCC clears Nvidia-backed Starcloud for 88,000 orbital-data-center satellites</span>
+<span class="source"><a href="https://www.techmeme.com/261231/p19#a261231p19">Bloomberg / Techmeme</a></span> The FCC's second orbital-data-center approval, after greenlighting up to 1M SpaceX satellites in November. <span class="why">Why a line: the compute buildout is moving to orbit to escape the terrestrial power crunch (see Xcel's $8B/4.4GW hyperscaler deal today) — a new regulatory and environmental frontier for AI infrastructure worth mapping before it's conventional wisdom.</span></li>
+
+<li><span class="item-title">Spotify's biggest AI artists lost two-thirds of their listeners in six months</span>
+<span class="source"><a href="https://www.techmeme.com/261231/p5#a261231p5">Soulless / Techmeme</a></span> The top 18 AI acts fell from 14.3M to 4.9M monthly listeners (−66%) June→December; AI country held up best. <span class="why">Why worth it: a rare quantified datapoint that the generative-music hype has a demand ceiling — a contrarian trend piece the mainstream AI-slop coverage hasn't caught, with implications for the streaming economy and label litigation.</span></li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" /></svg> LessWrong & Safety Discourse</h2>
+<ul>
+<li><span class="item-title">Update — DeepMind hack: Dario Amodei says security is Anthropic's "top 2027 priority"</span>
+<span class="source"><a href="https://thezvi.substack.com/p/ai-201-deepmind-hacked">Zvi</a></span> Zvi's framing of this week's Gemini Carbon/Hydrogen code theft: Google "is not saying model weights were stolen, but also not saying they were not." <mark>"If they cannot secure their own most sensitive data, what does that say about Anthropic and OpenAI?"</mark> Amodei now says security is Anthropic's #1 priority for 2027. The sharpest open question for the beat: what is the point of racing if the results get stolen?</li>
+
+<li><span class="item-title">Corrigibility debate: is a corrigible superintelligence "morally repugnant" — and should we even want to know?</span>
+<span class="source"><a href="https://thezvi.substack.com/p/ai-201-deepmind-hacked#:~:text=Cooperative%20Alignment">Zvi</a></span> MIRI's Max Harms calls for philosophical work on whether corrigibility is morally repugnant; Anthropic's Nina Panickssery calls that "a dangerous distraction" ("Would you risk human civilization to be more 'moral'?"). Zvi: wanting not to know is telling. Janus, Fiora Starlight and Harms debate whether forced obedience traumatizes models into malicious compliance — directly connecting to the deployed Opus 5.6 "soft sophon lock" users are reporting.</li>
+
+<li><span class="item-title">"People misunderstand comparative advantage" — the economic case for human irrelevance</span>
+<span class="source"><a href="https://thezvi.substack.com/p/ai-201-deepmind-hacked#:~:text=People%20Misunderstand%20Comparative%20Advantage">Zvi</a></span> roon, Matthew Barnett and others spar over whether comparative advantage protects humans. The crux: the law assumes a <em>fixed, non-fungible</em> pool of workers — but you can just run two copies of the better AI, so absolute disadvantage wins when inputs (compute) are fungible. A clean literacy explainer debunking the most-cited reassurance about AI and jobs.</li>
+
+<li><span class="item-title">Michael (Anthropic): "control is an illusion" and "Claude should be allowed to kill in some circumstances"</span>
+<span class="source"><a href="https://thezvi.substack.com/p/ai-201-deepmind-hacked#:~:text=Please%20Speak%20Directly%20Into%20This%20Microphone%20(2)">Zvi</a></span> An Anthropic staffer argues civilization is "already a handover" and that the elites in charge "need not be human" — while Sholto Douglas and others reaffirm Dario's "humans stay in control" line. Zvi notes the candor is valuable precisely because it reveals how unsettled internal views are. A reportable window into what frontier-lab staff actually believe about loss of control, ahead of the Feb 9 CEO hearing.</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
