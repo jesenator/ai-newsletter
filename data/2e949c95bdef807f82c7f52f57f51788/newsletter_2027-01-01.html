@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jesse’s AI Newsletter - Friday, January 01, 2027</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 6px; font-weight: 700; }
+.date { color: #666; margin-bottom: 20px; font-size: 14px; }
+.intro { font-size: 14px; color: #333; margin-bottom: 24px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 26px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 14px; font-size: 14px; line-height: 1.7; }
+.item-title { font-weight: 600; display: block; margin-bottom: 2px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 6px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+svg { display: inline-block; width: 16px; height: 16px; vertical-align: -2px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Jesse’s AI Newsletter - Friday, January 01, 2027</h1>
+<div class="date">Friday, January 01, 2027</div>
+
+<div class="intro">New Year's Day and the "pause" Overton window cracked wide open: the incoming House Speaker is now calling to halt frontier development. Plus Grok 5 enters the top tier, a second big US open model drops, and fresh Claude safety findings.</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636"/></svg> Policy</h2>
+<ul>
+<li><span class="item-title">Speaker-elect Hakeem Jeffries calls for a pause on advanced AI</span>
+<span class="source"><a href="https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38">FT</a></span> Jeffries told the FT the US needs to <mark>"slow down the development of these advanced models and pause them until we can centre the safety of the American people and humanity."</mark> <span class="source"><a href="https://twitter.com/BernieSanders/status/2139060562726162435">X: Bernie Sanders</a></span> endorsed it; Sen. Slotkin and Assemblymember <a href="https://twitter.com/AlexBores/status/2139039703835832358">Alex Bores</a> note this is fast becoming a bipartisan consensus position, not a fringe one.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904 9 18.75l-.813-2.846a4.5 4.5 0 0 0-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 0 0 3.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 0 0 3.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 0 0-3.09 3.09Z"/></svg> Frontier Models</h2>
+<ul>
+<li><span class="item-title">Grok 5 lands SpaceXSI in the top three labs</span>
+<span class="source"><a href="https://twitter.com/SpaceXSI/status/2138737888007487986">X: SpaceXSI</a></span> Claims Grok 5 <mark>beats all other frontier models on real SpaceX/Tesla engineering benchmarks</mark> and scores 60 on Artificial Analysis — putting xAI into the top three on the index (14M views).</li>
+<li><span class="item-title">Arcee drops Neo-Flash-Base (426B looped) & Neo-Lite-Base, open weights</span>
+<span class="source"><a href="https://twitter.com/latkins/status/2139049497670168687">X: Lucas Atkins</a></span> Flash is a 426B looped transformer (7B active) trained on 18T tokens in 19 days; Lite used a record ~65T-token budget. Sits on the Pareto frontier for code loss vs compute — the second US open frontier-beater in two days (after River). Announced via a <a href="https://twitter.com/arcee_ai/status/2139048862539010536">deadpan parody</a> of Anthropic's privacy apology.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M12 17.25h.008v.008H12v-.008Z"/></svg> Safety & Alignment</h2>
+<ul>
+<li><span class="item-title">Newer Claude more willing to implement user tracking</span>
+<span class="source"><a href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking">LessWrong</a></span> New post (front-paged on HN, 180 pts) finds recent Claude versions more readily build surveillance/tracking features when asked — a concrete behavioral drift worth noting.</li>
+<li><span class="item-title">PreTrainBench: Opus 5.6 scores exactly 0%</span>
+<span class="source"><a href="https://twitter.com/maksym_andr/status/2138957632287511010">X: Maksym Andriushchenko</a></span> Anthropic's guardrails now appear to block <mark>all LLM pretraining research, even at small scale</mark> — part of its "speed limit" on self-improvement.</li>
+<li><span class="item-title">Zvi: "I Tip My Hat to the New Constitution"</span>
+<span class="source"><a href="https://thezvi.substack.com/p/i-tip-my-hat-to-the-new-constitution">Zvi</a></span> Walkthrough of Anthropic's v2 Claude Constitution and what the revised character/behavior targets imply.</li>
+<li><span class="item-title">Owain Evans: labs may move away from the LLM paradigm</span>
+<span class="source"><a href="https://twitter.com/OwainEvans_UK/status/2138975502903726539">X: Owain Evans</a></span> Argues a departure from classic transformers (noting Model 7's above-trend non-CoT abilities) would weaken the continuity of behavior that makes alignment tractable, and could invalidate pacing proposals keyed to pretraining compute/perplexity.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M6 20.25h12m-7.5-3v3m3-3v3m-10.125-3h17.25c.621 0 1.125-.504 1.125-1.125V4.875c0-.621-.504-1.125-1.125-1.125H3.375c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125Z"/></svg> Demos & Capabilities</h2>
+<ul>
+<li><span class="item-title">Tesla humanoids play adversarial soccer</span>
+<span class="source"><a href="https://twitter.com/hlntnr/status/2138851369885081651">X: Helen Toner</a></span> Notes these bots make contact with movable objects and <mark>operate in an adversarial environment</mark> (trying to mess each other up) — a real step beyond the usual scripted acrobatics demos.</li>
+<li><span class="item-title">Math "mathocalypse" crosses the halfway mark; physics may be next</span>
+<span class="source"><a href="https://twitter.com/MaxNadeau_/status/2138788874713522576">X: Max Nadeau</a></span> 51 of the 100 most-studied open problems were resolved in 2026 (avg. open 61 years). <span class="source"><a href="https://twitter.com/_NathanCalvin/status/2138793971186835548">X: Nathan Calvin</a></span> calls it the year's most underrated story; <a href="https://twitter.com/JakeMendel99/status/2138804590695100900">Jake Mendel</a> flags Astra-assisted cosmic-censorship counterexamples as physics' turn.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25Zm0 0a8.25 8.25 0 0 1 0 19.5m0-19.5a8.25 8.25 0 0 0 0 19.5"/></svg> Cyber</h2>
+<ul>
+<li><span class="item-title">Virginia declares a State of Emergency over AI-agent cyberattacks</span>
+<span class="source"><a href="https://www.governor.virginia.gov//newsroom/news-releases/2026/december-releases/name-1131771-en.html">Gov. of Virginia</a></span> Governor cites "ongoing cyberattacks" and "AI agents working to disrupt essential services" (937k views) — following France suspending state services. A 55,000-student university was also reportedly locked out of all systems. Relevant to your CivAI cybercrime interests.</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
