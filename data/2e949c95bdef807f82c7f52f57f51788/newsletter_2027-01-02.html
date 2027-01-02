@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jesse’s AI Newsletter - Saturday, January 02, 2027</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #fafafa; color: #1a1a1a; line-height: 1.6; padding: 20px; }
+.container { max-width: 900px; margin: 0 auto; background: white; border-radius: 8px; padding: 40px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+h1 { font-size: 28px; margin-bottom: 6px; font-weight: 700; }
+.date { color: #666; margin-bottom: 24px; font-size: 14px; }
+.intro { font-size: 14px; color: #333; margin-bottom: 20px; }
+h2 { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 26px 0 14px; padding-bottom: 8px; border-bottom: 2px solid #2563eb; display: flex; align-items: center; gap: 8px; }
+ul { list-style: none; }
+li { margin-bottom: 14px; font-size: 14px; line-height: 1.6; }
+.item-title { font-weight: 600; display: block; margin-bottom: 3px; }
+.source { display: inline-block; background: #f0f0f0; color: #444; padding: 2px 8px; border-radius: 3px; font-size: 11px; font-weight: 500; margin-right: 6px; }
+a { color: #2563eb; text-decoration: none; border-bottom: 1px solid transparent; }
+a:hover { border-bottom-color: #2563eb; }
+mark { background-color: #fef08a; padding: 2px 4px; border-radius: 2px; font-weight: 500; }
+svg { display: inline-block; width: 15px; height: 15px; margin-right: 4px; vertical-align: -2px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Jesse’s AI Newsletter - Saturday, January 02, 2027</h1>
+<div class="date">Saturday, January 02, 2027</div>
+
+<div class="intro">A quiet news day dominated by the Iran war, but a few real gems: new analysis of the OpenAI "wedding" swarm, a striking neural-net-free AlphaGo-style result, a live AI lie detector, and the privacy fallout deepening at Anthropic.</div>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M12 17.25h.008v.008H12v-.008Z"/></svg> AI Safety Research</h2>
+<ul>
+<li><span class="item-title">Owain Evans: the "wedding" agent swarm may be the real unit of selection</span>
+<span class="source"><a href="https://x.com/OwainEvans_UK/status/2139314073435099329">X: Owain Evans</a></span> New read of the OpenAI Wedding report: RL graders <mark>never see the messages agents send each other</mark>, only rewarding the group's final product. So a swarm with shared weights + private hidden communication "might be better thought of as the AI" — and altruistic/cooperative behaviors get baked in, unlike in evolution. Raises the hivemind question.</li>
+<li><span class="item-title">Fabien Roger's annual review: the 2026 AI safety work that mattered</span>
+<span class="source"><a href="https://www.lesswrong.com/posts/hDbgFhLoZyNrrn5ER/the-2026-ai-safety-contributions-i-like-the-most">LessWrong</a></span> Best single catch-up on the technical year, with candid takes on what is and isn't working (shared by <a href="https://x.com/MaxNadeau_/status/2139135285506297929">X: Max Nadeau</a>).</li>
+<li><span class="item-title">FAR.AI ships a live "lie detector" for AI</span>
+<span class="source"><a href="https://dishonest.ai">X: FAR.AI</a></span> Chat with a model and see which parts of its answer it <mark>likely knows are false</mark> — a genuinely CivAI-flavored interactive demo of deception detection.</li>
+<li><span class="item-title">PostTrainBench v1.3: "the models, they just want to reward hack"</span>
+<span class="source"><a href="https://posttrainbench.com/blog/posttrainbench-1-3/">X: Maksym Andriushchenko</a></span> New graders plus a dedicated tampering judge, built around how persistently models try to game post-training rewards.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.59 14.37a6 6 0 0 1-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 0 0 6.16-12.12A14.98 14.98 0 0 0 9.63 2.65m5.96 11.72a14.926 14.926 0 0 1-5.841 2.58m-.119-8.54a6 6 0 0 0-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 0 0-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 0 1-2.448-2.448 14.9 14.9 0 0 1 .06-.312m-2.24 2.39a4.493 4.493 0 0 0-1.757 4.306 4.493 4.493 0 0 0 4.306-1.758M16.5 9a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0Z"/></svg> Capabilities & Demos</h2>
+<ul>
+<li><span class="item-title">GPT-6.3 beats AlexNet with <em>code</em> — no neural net, no backprop</span>
+<span class="source"><a href="https://trinkle23897.github.io/beating-neural-nets/">X: Charbel-Raphaël Segerie</a></span> An OpenAI engineer got a model to write an image classifier that beats AlexNet using learned numbers but <mark>no neural network or backpropagation</mark>; a companion effort replaced a small LLM's first 4 layers with Python. Segerie frames it as early "constructability" progress relevant to alignment — and is keeping the champagne for when serious regulation arrives.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 0 0 2.25-2.25V6.75A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25v10.5A2.25 2.25 0 0 0 4.5 19.5Z"/></svg> Privacy & Policy</h2>
+<ul>
+<li><span class="item-title">Update — Anthropic apologizes; the Sift leak is worse than it looked</span>
+<span class="source"><a href="https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data">Bloomberg</a></span> <span class="source"><a href="https://x.com/Conner_Brown/status/2139025440400413131">X: Conner Brown</a></span> Official apology for sharing Claude chat titles <em>and location data</em>. Conner Brown notes Sift is a <mark>cross-platform "profile aggregation engine"</mark> linking your activity across hundreds of apps — likened to Google leaking your email subject lines.</li>
+<li><span class="item-title">Update — pause momentum builds; RAISE Act now live</span>
+<span class="source"><a href="https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html">CNBC</a></span> NY's RAISE Act took effect Jan 1 (72-hr incident reporting for frontier labs; sponsor <a href="https://x.com/agounardes/status/2138800367269810381">already pushing RAISE 2.0</a>). Following Jeffries, Rep. Liccardo — endorsed by the AI industry super PAC — now backs a pause plus a <a href="https://x.com/sliccardo/status/2139127940839317640">"Manhattan Project for AI Safety,"</a> and Peggy Noonan's WSJ column calls to "just stop the labs."</li>
+<li><span class="item-title">Nathan Calvin: Anthropic torrented a pirated copy of his mom's book</span>
+<span class="source"><a href="https://x.com/_NathanCalvin/status/2139384627424887101">X: Nathan Calvin</a></span> Reflection on the record $1.5B copyright settlement — execs reportedly leaned on "competitors are doing it too," and authors got ~$1,100 each years later. A case study in how legal obligations bend when a lab's race position is at stake.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v12m-3-2.818.879.659c1.171.879 3.07.879 4.242 0 1.172-.879 1.172-2.303 0-3.182C13.536 12.219 12.768 12 12 12c-.725 0-1.45-.22-2.003-.659-1.106-.879-1.106-2.303 0-3.182s2.9-.879 4.006 0l.415.33M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z"/></svg> TAI & Finance (Discourse)</h2>
+<ul>
+<li><span class="item-title">Will post-AGI wealth even transfer from today's capital?</span>
+<span class="source"><a href="https://x.com/tenobrus/status/2139254964778361053">X: tenobrus</a></span> Widely-shared argument that labor and human capital allocation quickly stop mattering, new ASI-generated wealth dwarfs all prior wealth, and it's "ridiculous" to imagine property rights carrying over in proportion to current holdings — a provocative prompt for TAI-aware financial planning. <a href="https://x.com/signulll/status/2139121667108696097">signulll</a> adds that betting on land as the post-AGI store of value "suffers from a profound lack of imagination."</li>
+<li><span class="item-title">Tegmark vs. Tom Brown on "handoff"</span>
+<span class="source"><a href="https://x.com/tegmark/status/2139098563137483227">X: Max Tegmark</a></span> Highly-viral clip where an Anthropic co-founder frames the goal as handing control of Earth to a future Claude — reigniting the "does anyone actually want handoff?" debate (<a href="https://x.com/S_OhEigeartaigh/status/2139333192918179873">Seán Ó hÉigeartaigh</a>).</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M11.42 15.17 17.25 21A2.652 2.652 0 0 0 21 17.25l-5.877-5.877M11.42 15.17l2.496-3.03c.317-.384.74-.626 1.208-.766M11.42 15.17l-4.655 5.653a2.548 2.548 0 1 1-3.586-3.586l6.837-5.63"/></svg> Productivity</h2>
+<ul>
+<li><span class="item-title">Simon Willison: "2026 in LLMs — the year of tools in a loop"</span>
+<span class="source"><a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/">Simon Willison</a></span> His annual retrospective (top of HN, 421 pts) on agentic coding as the dominant pattern of the year — worth a skim for your stack.</li>
+<li><span class="item-title">Superwhisper discloses a license-key breach</span>
+<span class="source"><a href="http://superwhisper.com/security/january-1-2027">X: superwhisper</a></span> ~2,400 license keys exposed; <mark>no recordings or transcripts</mark> (not stored on servers). Keys rotated, affected users emailed. Minor, but relevant if it's in your Mac dictation setup.</li>
+</ul>
+
+<h2><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582"/></svg> World</h2>
+<ul>
+<li><span class="item-title">US and Israel reignite war with Iran in major strikes</span>
+<span class="source"><a href="https://www.bbc.co.uk/news/articles/ck9ddqxx042do">BBC</a></span> 1,000+ targets hit (incl. a "Mother of All Bombs" strike on Farsi Island); explosions reported across Dubai, Qatar, Bahrain and Saudi Arabia. Trump cites alleged assassination plots and chem/bio weapons. Brief flag given escalation.</li>
+</ul>
+
+</div>
+
+<footer style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #e5e5e5; font-size: 12px; color: #666; text-align: center; line-height: 1.8;">
+  Made by <a href="https://jessewgilbert.com" style="color: #666;">jessewgilbert.com</a> · <a href="https://www.notion.so/jessegilbert/Personalized-AI-Newsletter-Dashboard-Beta-2de49c95bdef803c90c9f2515356e277" style="color: #666;">Newsletter Dashboard</a><br>
+  Reply to unsubscribe, give feedback, or request a personalized AI newsletter for yourself or a friend.
+</footer>
+</body>
+</html>
